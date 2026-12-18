@@ -1,0 +1,22 @@
+[
+  {
+    "name": "51 temporary fixtures available in actual production DB",
+    "status": "PASS"
+  },
+  {
+    "name": "51 chronological views across requests capped at 50 with recent projection 20",
+    "status": "PASS"
+  },
+  {
+    "name": "Clear history persists empty server state",
+    "status": "PASS"
+  },
+  {
+    "name": "Unread API isolated new user zero",
+    "status": "PASS"
+  },
+  {
+    "name": "Cross-origin isolation from unapproved domain",
+    "status": "PASS"
+  }
+]
