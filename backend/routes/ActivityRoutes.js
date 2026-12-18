@@ -2,8 +2,8 @@ const r = require('express').Router(), A = require('../models/Activity'), P = re
 r.use(require('../auth'));
 r.get('/', async (q, s) => s.json(await A.findOne({ userId: q.userId }) || { views: [], theme: 'system', favorites: [], disabled: [] }));
 r.post('/views', async (q, s) => { if (!Array.isArray(q.body.views) || q.body.views.length > 50)
-    return s.status(400).json({ message: 'At most 50 views' }); const ids = q.body.views.map(x => x.productId); if (ids.some(id => !require('mongoose').isValidObjectId(id)))
-    return s.status(400).json({ message: 'Invalid product' }); const valid = new Set((await P.find({ _id: { $in: ids } }).select('_id')).map(p => String(p._id))); const incoming = q.body.views.filter(v => valid.has(v.productId)); await A.updateOne({ userId: q.userId }, { $setOnInsert: { views: [], version: 0 } }, { upsert: true }); for (let i = 0; i < 10; i++) {
+    return s.status(400).json({ message: 'At most 50 views' }); if(q.body.views.some(v=>!v||typeof v.productId!=="string"||!Number.isFinite(v.at)||v.at<0)) return s.status(400).json({message:"Invalid product view"}); const ids = q.body.views.map(x => x.productId); if (ids.some(id => !require('mongoose').isValidObjectId(id)))
+    return s.status(400).json({ message: 'Invalid product' }); const valid = new Set((await P.find({ _id: { $in: ids } }).select('_id')).map(p => String(p._id))); const incoming = q.body.views.filter(v => valid.has(v.productId)); try { await A.updateOne({ userId: q.userId }, { $setOnInsert: { views: [], version: 0 } }, { upsert: true }); } catch(error) { if(error.code!==11000) throw error; } for (let i = 0; i < 10; i++) {
     const old = await A.findOne({ userId: q.userId });
     const views = history(old.views, incoming);
     const result = await A.updateOne({ _id: old._id, version: old.version }, { $set: { views }, $inc: { version: 1 } });

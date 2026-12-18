@@ -1,0 +1,119 @@
+{
+  "deployId": "dep-dcilmknf3r2c73c4sus0",
+  "commit": "e7efca8860466d7e53147f831f5dc59ab28ab664",
+  "scope": "Isolated QA database on deployed Render runtime and Atlas cluster, no actual payments or end-user notifications",
+  "logs": [
+    {
+      "message": "  ✔ Signup and login issue usable JWTs (5669.003044ms)",
+      "timestamp": "2026-12-18T16:12:52.086641222Z"
+    },
+    {
+      "message": "  ✔ Concurrent history merges retain distinct entries and latest timestamps (1509.559752ms)",
+      "timestamp": "2026-12-18T16:12:53.701239636Z"
+    },
+    {
+      "message": "  ✔ Wishlist deduplicates and preferences persist (641.581656ms)",
+      "timestamp": "2026-12-18T16:12:54.342131245Z"
+    },
+    {
+      "message": "  ✔ Device token ownership cannot be stolen (711.777701ms)",
+      "timestamp": "2026-12-18T16:12:55.051933478Z"
+    },
+    {
+      "message": "  ✔ Save/restore retains SKU and stale writes conflict (606.140595ms)",
+      "timestamp": "2026-12-18T16:12:55.658391771Z"
+    },
+    {
+      "message": "  ✔ Price drop event, price detection and explicit acceptance (1881.198924ms)",
+      "timestamp": "2026-12-18T16:12:57.53985241Z"
+    },
+    {
+      "message": "  ✔ Checkout snapshots accurate totals and creates confirmation (678.389083ms)",
+      "timestamp": "2026-12-18T16:12:58.219005535Z"
+    },
+    {
+      "message": "  ✔ Combined filters and pagination metadata (177.464529ms)",
+      "timestamp": "2026-12-18T16:12:58.397424716Z"
+    },
+    {
+      "message": "  ✔ Invoice contains historical snapshot and owner-only access (174.356719ms)",
+      "timestamp": "2026-12-18T16:12:58.571230964Z"
+    },
+    {
+      "message": "  ✔ Signed payment audit deduplicates and rejects changed replay (1011.794382ms)",
+      "timestamp": "2026-12-18T16:12:59.582892179Z"
+    },
+    {
+      "message": "  ✔ Shipping, delivery, return and refund restore inventory once (2126.569113ms)",
+      "timestamp": "2026-12-18T16:13:01.709646462Z"
+    },
+    {
+      "message": "  ✔ Reorder checks current price and SKU (505.498884ms)",
+      "timestamp": "2026-12-18T16:13:02.216122699Z"
+    },
+    {
+      "message": "  ✔ Back-in-stock, campaigns and abandoned-cart deduplicate (10059.307964ms)",
+      "timestamp": "2026-12-18T16:13:12.275607613Z"
+    },
+    {
+      "message": "  ✔ Refund completion is signed and state constrained (673.213139ms)",
+      "timestamp": "2026-12-18T16:13:12.948754979Z"
+    },
+    {
+      "message": "  ✔ Cancellation restores stock exactly once (1494.343599ms)",
+      "timestamp": "2026-12-18T16:13:14.443308599Z"
+    },
+    {
+      "message": "{\"measurement\":\"local-order-query\",\"executionTimeMillis\":0,\"documentsExamined\":2,\"keysExamined\":2,\"nReturned\":2}",
+      "timestamp": "2026-12-18T16:13:14.526274452Z"
+    },
+    {
+      "message": "  ✔ Indexed order query execution measured against real MongoDB (84.408352ms)",
+      "timestamp": "2026-12-18T16:13:14.527536441Z"
+    },
+    {
+      "message": "HOSTED_QA_DATABASE_REMOVED myntra_qa_gaps_261218_1610",
+      "timestamp": "2026-12-18T16:13:15.632265243Z"
+    },
+    {
+      "message": "✔ Full real-database feature workflow (35042.771181ms)",
+      "timestamp": "2026-12-18T16:13:15.639814566Z"
+    },
+    {
+      "message": "ℹ tests 17",
+      "timestamp": "2026-12-18T16:13:15.696683391Z"
+    },
+    {
+      "message": "ℹ suites 0",
+      "timestamp": "2026-12-18T16:13:15.696713392Z"
+    },
+    {
+      "message": "ℹ pass 17",
+      "timestamp": "2026-12-18T16:13:15.696716763Z"
+    },
+    {
+      "message": "ℹ fail 0",
+      "timestamp": "2026-12-18T16:13:15.696718713Z"
+    },
+    {
+      "message": "ℹ cancelled 0",
+      "timestamp": "2026-12-18T16:13:15.696720543Z"
+    },
+    {
+      "message": "ℹ skipped 0",
+      "timestamp": "2026-12-18T16:13:15.696722793Z"
+    },
+    {
+      "message": "ℹ todo 0",
+      "timestamp": "2026-12-18T16:13:15.696725063Z"
+    },
+    {
+      "message": "ℹ duration_ms 35494.316773",
+      "timestamp": "2026-12-18T16:13:15.696729183Z"
+    },
+    {
+      "message": "HOSTED_QA_RESULT gaps_261218_1610 0",
+      "timestamp": "2026-12-18T16:13:15.79199517Z"
+    }
+  ]
+}

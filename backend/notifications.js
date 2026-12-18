@@ -1,6 +1,6 @@
 const m = require('mongoose'), crypto = require('node:crypto');
 const categories = ['order', 'payment', 'shipping', 'delivery', 'price-drop', 'back-in-stock', 'promotion', 'abandoned-cart'];
-const schema = new m.Schema({ userId: { type: m.Schema.Types.ObjectId, required: true }, category: { type: String, enum: categories }, key: { type: String, unique: true }, payload: m.Schema.Types.Mixed, readAt: {type:Date,default:null}, status: { type: String, default: 'pending' }, attempts: { type: Number, default: 0 }, due: { type: Date, default: Date.now }, lease: String, log: [String] }, { timestamps: true });
+const schema = new m.Schema({ userId: { type: m.Schema.Types.ObjectId, required: true }, category: { type: String, enum: categories }, key: { type: String, unique: true }, payload: m.Schema.Types.Mixed, readAt: {type:Date,default:null}, status: { type: String, default: 'pending' }, attempts: { type: Number, default: 0 }, due: { type: Date, default: Date.now }, lease: String, deliveredDeviceIds: [m.Schema.Types.ObjectId], log: [String] }, { timestamps: true });
 schema.index({ status: 1, due: 1 });
 schema.index({ userId: 1, createdAt: -1 });
 const N = m.model('Notification', schema), D = m.model('Device', new m.Schema({ userId: { type: m.Schema.Types.ObjectId, index: true }, token: { type: String, unique: true } }));
@@ -14,26 +14,32 @@ async function tick(transport = localTransport) { const now = new Date(); await 
     let status = 'disabled';
     if (!a?.disabled.includes(n.category)) {
         const devices = await D.find({ userId: n.userId });
-        status = transport === localTransport ? 'local-test' : 'accepted';
+        const delivered = new Set((n.deliveredDeviceIds || []).map(String));
         for (const d of devices) {
+            if (delivered.has(String(d._id))) continue;
+            const activeLease = await N.updateOne({ _id: n._id, lease }, { $set: { due: new Date(Date.now() + 60000) } });
+            if (activeLease?.matchedCount === 0) return;
             const result = await transport.send(d.token, n.payload);
-            log.push(result.detail || result.status);
-            if (result.status === 'invalid-token')
+            const detail = result.detail || result.status;
+            if (result.status === 'invalid-token') {
                 await D.deleteOne({ _id: d._id, userId: n.userId });
-            else if (!['accepted', 'local-test'].includes(result.status))
+                await N.updateOne({ _id: n._id, lease }, { $push: { log: detail } });
+            } else if (['accepted', 'local-test'].includes(result.status)) {
+                await N.updateOne({ _id: n._id, lease }, { $addToSet: { deliveredDeviceIds: d._id }, $push: { log: detail } });
+                delivered.add(String(d._id));
+            } else {
+                log.push(detail);
                 throw Error('Delivery retry requested');
+            }
         }
-        if (!devices.length) {
-            status = 'in-app';
-            log.push('No registered devices; retained in notification inbox');
-        }
-        else if (transport === localTransport)
-            log.push('Simulation only');
+        status = delivered.size ? (transport === localTransport ? 'local-test' : 'accepted') : 'in-app';
+        if (!delivered.size) log.push('No valid registered devices; retained in notification inbox');
+        else if (transport === localTransport) log.push('Simulation only');
     }
     await N.updateOne({ _id: n._id, lease }, { $set: { status }, $push: { log: { $each: log } } });
 }
 catch (e) {
-    await N.updateOne({ _id: n._id, lease }, { $set: { status: n.attempts >= 5 ? 'failed' : 'pending', due: new Date(Date.now() + 2 ** n.attempts * 1000) }, $push: { log: String(e.message) } });
+    await N.updateOne({ _id: n._id, lease }, { $set: { status: n.attempts >= 5 ? 'failed' : 'pending', due: new Date(Date.now() + 2 ** n.attempts * 1000) }, $push: { log: { $each: [...log, String(e.message)] } } });
 } }
 async function schedule() { const B = require('./models/Bag'); const rows = await B.aggregate([{ $match: { saved: false } }, { $group: { _id: '$userId', lastChange: { $max: '$updatedAt' } } }, {$match:{lastChange:{$lt:new Date(Date.now()-3600000)}}}, { $limit: 500 }]); for (const row of rows)
     await enqueue(row._id, 'abandoned-cart', 'cart:' + row._id + ':' + new Date(row.lastChange).getTime(), { screen: '/bag', message: 'Your shopping bag is waiting' }); }

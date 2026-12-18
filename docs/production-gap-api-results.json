@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Concurrent history merges keep distinct views and newest duplicate",
+    "status": "PASS",
+    "detail": {
+      "count": 2,
+      "latestPreserved": true
+    }
+  },
+  {
+    "name": "Public device token race, dedup and second-device ownership isolation",
+    "status": "PASS",
+    "detail": {
+      "concurrentStatuses": [
+        409,
+        200
+      ],
+      "twoOwnedTokens": true
+    }
+  },
+  {
+    "name": "Actual recommendation response latency and deterministic repeat",
+    "status": "PASS",
+    "detail": {
+      "samplesMs": [
+        213,
+        214,
+        215,
+        217,
+        218,
+        218,
+        219,
+        225
+      ],
+      "medianMs": 217,
+      "maxMs": 225,
+      "catalogSize": 4
+    }
+  }
+]

@@ -7,11 +7,11 @@ for (const scenario of ['disabled', 'local', 'invalid', 'retry'])
         if (scenario === 'invalid')
             assert(removed);
         if (scenario === 'disabled')
-            assert.equal(writes[0].$set.status, 'disabled');
+            assert.equal(writes.at(-1).$set.status, 'disabled');
         if (scenario === 'retry')
-            assert.equal(writes[0].$set.status, 'pending');
+            assert.equal(writes.at(-1).$set.status, 'pending');
         if (scenario === 'local')
-            assert.equal(writes[0].$set.status, 'local-test');
+            assert.equal(writes.at(-1).$set.status, 'local-test');
     }
     finally {
         [N.updateMany, N.findOneAndUpdate, N.updateOne, D.find, D.deleteOne, A.findOne] = original;
