@@ -18,8 +18,8 @@ export default function Profile() {
     const styles = makeStyles(palette);
     const router = useRouter();
     const { user, logout } = useAuth();
-    const handleLogout = () => {
-        logout();
+    const handleLogout = async () => {
+        await logout();
         router.replace("/");
     };
     if (!user) {

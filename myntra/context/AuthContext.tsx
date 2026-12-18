@@ -1,3 +1,4 @@
+import { flushThemeUpdates } from '@/utils/preferences';
 import { mergeHistory } from '@/utils/history';
 import * as SecureStore from '@/utils/persistence';
 import { createContext, useContext, useEffect, useState } from "react";
@@ -13,7 +14,7 @@ type AuthContextType = {
     } | null;
     Signup: (fullName: string, email: string, password: string) => Promise<void>;
     login: (email: string, password: string) => Promise<void>;
-    logout: () => void;
+    logout: () => Promise<void>;
 };
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 export const AuthProvider = ({ children }: {
@@ -80,7 +81,7 @@ export const AuthProvider = ({ children }: {
             throw new Error(data.message || "Login failed");
         }
     };
-    const logout = async () => {
+    const logout = async () => { await flushThemeUpdates();
         const device=await SecureStore.getItemAsync('deviceToken');if(device){await axios.delete('/notifications/devices',{data:{token:device}}).catch(()=>{});await SecureStore.deleteItemAsync('deviceToken');}
         await SecureStore.deleteItemAsync('authToken');
         await clearUserData();

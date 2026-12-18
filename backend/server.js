@@ -43,7 +43,7 @@ app.use("/bag", Bagroutes);
 app.use("/wishlist", Wishlistroutes);
 app.use("/Order", OrderRoutes);
 app.use((err, req, res, next) => res.status(err.status || (err.code === 11000 ? 409 : err.name === 'CastError' || err.name === 'ValidationError' ? 400 : 500)).json({ message: err.status ? err.message : 'Request failed' }));
-async function start() { await mongoose.connect(process.env.MONGO_URI); if (process.env.NODE_ENV === "production") { const deleted = await mongoose.connection.collection("products").deleteMany({qaRun: "production-qa-history-20261218"}); console.log("Removed isolated production QA history fixtures:", deleted.deletedCount); } for (const model of Object.values(mongoose.models))
+async function start() { await mongoose.connect(process.env.MONGO_URI); for (const model of Object.values(mongoose.models))
     await model.init(); require('./sync').watch(); let busy = false; setInterval(async () => { if (busy)
     return; busy = true; try {
     await require('./notifications').schedule();

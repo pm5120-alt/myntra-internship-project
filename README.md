@@ -33,3 +33,6 @@ The supplied `myntra-native-verified.apk` was built and installed on a Moto G85 
 - Web: https://myntra-internship-project.vercel.app/
 - API: https://myntra-internship-backend.onrender.com/health
 - Original physically verified APK: [GitHub release v1.0.0](https://github.com/pm5120-alt/myntra-internship-project/releases/tag/v1.0.0). [Download original APK](https://github.com/pm5120-alt/myntra-internship-project/releases/download/v1.0.0/myntra-native-verified.apk). This exact APK uses a loopback API and was verified with a local ADB-reversed backend. Production APK testing requires a build with the production API URL.
+
+- [Production-configured Android APK](https://github.com/pm5120-alt/myntra-internship-project/releases/download/v1.0.0/myntra-production.apk). Signed build with production API and Expo project embedded; the user waived a repeat physical device test. See [production Android artifact verification](docs/PRODUCTION_ANDROID.md).
+- [Live production verification matrix](docs/PRODUCTION_REQUIREMENTS.md) and [source restoration manifest](docs/PRODUCTION_SOURCE_MANIFEST.tsv).

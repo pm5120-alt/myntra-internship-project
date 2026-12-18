@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Cold start trending popularity and exact score order",
+    "status": "PASS"
+  },
+  {
+    "name": "Browsing signal exact ranking and continue shopping",
+    "status": "PASS"
+  },
+  {
+    "name": "Wishlist signal exact ranking",
+    "status": "PASS"
+  },
+  {
+    "name": "Favorite category signal exact ranking",
+    "status": "PASS"
+  },
+  {
+    "name": "Purchase affinity, exclusion and continue shopping exclusion",
+    "status": "PASS"
+  }
+]

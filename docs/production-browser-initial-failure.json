@@ -1,0 +1,44 @@
+{
+  "site": "https://myntra-internship-project.vercel.app",
+  "browser": "Chrome Chromium",
+  "results": [
+    {
+      "name": "Anonymous product view ? signup ? history merge",
+      "status": "FAIL",
+      "error": "expect(locator).toBeVisible() failed\n\nLocator: getByText('Choose available size / color')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Choose available size / color') with timeout 5000ms\n  - waiting for getByText('Choose available size / color')\n"
+    },
+    {
+      "name": "Browser variant selection, cart save and restore",
+      "status": "FAIL",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'S / Default ? In stock', exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "Browser checkout and actual PDF invoice download",
+      "status": "FAIL",
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/orders\" until \"load\"\n============================================================"
+    },
+    {
+      "name": "Browser cancel, reorder and stock restoration",
+      "status": "FAIL",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Reorder', exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "Second session login and real-time theme sync",
+      "status": "FAIL",
+      "error": "page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"https://myntra-internship-project.vercel.app/\" until \"load\"\n============================================================"
+    },
+    {
+      "name": "Browser notification unread, marking read and navigation",
+      "status": "FAIL",
+      "error": "expect(locator).toBeVisible() failed\n\nLocator: getByText(/Notifications \\([1-9][0-9]* unread\\)/)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText(/Notifications \\([1-9][0-9]* unread\\)/) with timeout 5000ms\n  - waiting for getByText(/Notifications \\([1-9][0-9]* unread\\)/)\n"
+    },
+    {
+      "name": "Browser recently viewed clearing",
+      "status": "FAIL",
+      "error": "expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Clear history' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('button', { name: 'Clear history' }) with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Clear history' })\n"
+    }
+  ],
+  "errors": [
+    "Minified React error #421; visit https://reactjs.org/docs/error-decoder.html?invariant=421 for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+  ]
+}
