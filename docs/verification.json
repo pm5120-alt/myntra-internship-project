@@ -1,0 +1,74 @@
+[
+  {
+    "check": "backend-tests",
+    "exitCode": 0
+  },
+  {
+    "check": "typecheck",
+    "exitCode": 0
+  },
+  {
+    "check": "frontend-tests",
+    "exitCode": 0
+  },
+  {
+    "check": "web-build",
+    "exitCode": 0
+  },
+  {
+    "check": "android-build",
+    "exitCode": 0
+  },
+  {
+    "check": "browser-workflow",
+    "exitCode": 0
+  },
+  {
+    "check": "browser-sync",
+    "exitCode": 0
+  },
+  {
+    "check": "browser-screen-coverage",
+    "exitCode": 0
+  },
+  {
+    "check": "native-fcm-config-resolution",
+    "exitCode": 0
+  },
+  {
+    "check": "post-svg-typecheck",
+    "exitCode": 0
+  },
+  {
+    "check": "post-svg-frontend-tests",
+    "exitCode": 0
+  },
+  {
+    "check": "post-svg-web-build",
+    "exitCode": 0
+  },
+  {
+    "check": "native-release-apk-build",
+    "exitCode": 0
+  },
+  {
+    "check": "native-apk-signature",
+    "exitCode": 0
+  },
+  {
+    "check": "physical-android-install-and-launch",
+    "exitCode": 0
+  },
+  {
+    "check": "physical-android-push-permission-and-token",
+    "exitCode": 0
+  },
+  {
+    "check": "real-expo-push-receipt-and-device-notification",
+    "exitCode": 0
+  },
+  {
+    "check": "physical-android-notification-tap-and-invoice-save",
+    "exitCode": 0
+  }
+]

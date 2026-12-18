@@ -1,0 +1,5 @@
+TypeScript: exit 0
+Jest: 2 suites passed, 2 tests passed, 1 snapshot passed
+Web Expo export: exit 0, 20 static routes
+Expo config: Firebase file resolves when supplied, local network plugin present, EAS project env resolves
+APK signature: verified with v2, 1 signer

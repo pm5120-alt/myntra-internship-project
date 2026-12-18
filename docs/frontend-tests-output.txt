@@ -1,0 +1,10 @@
+PASS components/__tests__/ThemedText-test.tsx
+PASS components/__tests__/Personalization-test.tsx
+
+Test Suites: 2 passed, 2 total
+Tests:       2 passed, 2 total
+Snapshots:   1 passed, 1 total
+Time:        2.195 s, estimated 5 s
+Ran all test suites.
+
+Exit code: 0

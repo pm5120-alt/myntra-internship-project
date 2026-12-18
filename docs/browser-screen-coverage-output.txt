@@ -1,0 +1,21 @@
+PASS mobile viewport light /
+PASS mobile viewport light /categories
+PASS mobile viewport light /product/000000000000000000000001
+PASS mobile viewport light /bag
+PASS mobile viewport light /wishlist
+PASS mobile viewport light /checkout
+PASS mobile viewport light /orders
+PASS mobile viewport light /notifications
+PASS mobile viewport light /profile
+PASS mobile viewport dark /
+PASS mobile viewport dark /categories
+PASS mobile viewport dark /product/000000000000000000000001
+PASS mobile viewport dark /bag
+PASS mobile viewport dark /wishlist
+PASS mobile viewport dark /checkout
+PASS mobile viewport dark /orders
+PASS mobile viewport dark /notifications
+PASS mobile viewport dark /profile
+PASS system setting, logout isolation and auth screens. No page errors.
+
+Exit code: 0

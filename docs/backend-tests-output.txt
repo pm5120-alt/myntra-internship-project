@@ -1,0 +1,66 @@
+✔ Reject unauthenticated /activity (61.931ms)
+✔ Reject unauthenticated /notifications (5.1268ms)
+✔ Reject unauthenticated /bag/507f1f77bcf86cd799439011 (4.5455ms)
+✔ Reject unauthenticated /wishlist/507f1f77bcf86cd799439011 (3.9298ms)
+✔ Reject unauthenticated /order/user/507f1f77bcf86cd799439011 (4.4362ms)
+✔ Reject unauthenticated /sync (3.3292ms)
+✔ Reject forged JWT (9.8178ms)
+✔ Reject expired JWT (2.9109ms)
+✔ Reject unsigned payment event (11.3138ms)
+✔ Reject unauthorized operator mutation (40.1362ms)
+✔ Credential validation runs before DB access (5.9159ms)
+✔ Authenticated checkout requires idempotency key (6.8206ms)
+✔ Cart rejects noninteger version before DB access (6.7557ms)
+{"synthetic":true,"products":60,"iterations":1000,"elapsedMs":34.5787,"personalizedPrecisionAt20":1,"popularityPrecisionAt20":0.45}
+✔ history keeps 50 unique and recent projection 20 (2.3039ms)
+✔ merge preserves latest duplicate and deterministic order (5.7434ms)
+✔ browsing independently affects ranking (16.1129ms)
+✔ wishlist independently affects ranking (1.9966ms)
+✔ purchases independently affects ranking (0.6816ms)
+✔ favorites independently affects ranking (1.5422ms)
+✔ trending independently affects ranking and cold start (2.76ms)
+✔ out of stock and purchased excluded; unique results (0.9587ms)
+✔ quantity rejects invalid inputs (1.2082ms)
+✔ signed payload detects tampering (6.0542ms)
+✔ synthetic evaluation and measured ranking latency (37.1544ms)
+✔ PDF contains snapshot totals and valid byte offset (2.7888ms)
+✔ Replica-set checkout, concurrency, isolation and rollback (1852.7973ms)
+✔ Cart rejects zero and fractional-independent bound (9.6726ms)
+✔ Unique constraints declared for cart, history, invoice and devices (0.8479ms)
+✔ Every required notification category supported (0.3178ms)
+✔ Local notification adapter explicitly labels simulation (0.4042ms)
+✔ Order preserves snapshot fields through model casting (5.1474ms)
+✔ Theme rejects unsupported choices (2.2547ms)
+✔ Worker disabled with stubbed persistence (2.6584ms)
+✔ Worker local with stubbed persistence (0.4486ms)
+✔ Worker invalid with stubbed persistence (0.4429ms)
+✔ Worker retry with stubbed persistence (0.328ms)
+▶ Full real-database feature workflow
+  ✔ Signup and login issue usable JWTs (560.333ms)
+  ✔ Concurrent history merges retain distinct entries and latest timestamps (58.6354ms)
+  ✔ Wishlist deduplicates and preferences persist (30.9471ms)
+  ✔ Device token ownership cannot be stolen (11.7516ms)
+  ✔ Save/restore retains SKU and stale writes conflict (25.6083ms)
+  ✔ Price drop event, price detection and explicit acceptance (35.1031ms)
+  ✔ Checkout snapshots accurate totals and creates confirmation (18.5381ms)
+  ✔ Combined filters and pagination metadata (12.1839ms)
+  ✔ Invoice contains historical snapshot and owner-only access (9.7489ms)
+  ✔ Signed payment audit deduplicates and rejects changed replay (30.8908ms)
+  ✔ Shipping, delivery, return and refund restore inventory once (52.0318ms)
+  ✔ Reorder checks current price and SKU (11.1203ms)
+  ✔ Back-in-stock, campaigns and abandoned-cart deduplicate (190.2895ms)
+  ✔ Refund completion is signed and state constrained (16.068ms)
+  ✔ Cancellation restores stock exactly once (33.9818ms)
+{"measurement":"local-order-query","executionTimeMillis":1,"documentsExamined":2,"keysExamined":2,"nReturned":2}
+  ✔ Indexed order query execution measured against real MongoDB (4.806ms)
+✔ Full real-database feature workflow (2707.1501ms)
+ℹ tests 53
+ℹ suites 0
+ℹ pass 53
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2903.8265
+
+Exit code: 0

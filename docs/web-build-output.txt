@@ -1,0 +1,35 @@
+Starting Metro Bundler
+Static rendering is enabled. Learn more: https://docs.expo.dev/router/reference/static-rendering/
+λ Bundled 2502ms node_modules\expo-router\node\render.js (2590 modules)
+Web Bundled 3296ms node_modules\expo-router\entry.js (2633 modules)
+
+› web bundles (1):
+_expo/static/js/web/entry-b4cb4d0c3a0cc4f351fcf2e33ad0530c.js (3.44 MB)
+
+› Static routes (20):
+/bag (34.2 kB)
+/login (25 kB)
+/ (index) (38.4 kB)
+/orders (21.3 kB)
+/signup (25.7 kB)
+/profile (34.1 kB)
+/checkout (28.7 kB)
+/_sitemap (34.8 kB)
+/wishlist (34 kB)
+/+not-found (21.1 kB)
+/(tabs)/bag (34.2 kB)
+/categories (33.1 kB)
+/(auth)/login (25 kB)
+/(tabs) (38.4 kB)
+/product/[id] (20.9 kB)
+/notifications (20.9 kB)
+/(auth)/signup (25.7 kB)
+/(tabs)/profile (34.1 kB)
+/(tabs)/wishlist (34 kB)
+/(tabs)/categories (33.1 kB)
+
+Exported: dist
+(node:6012) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Exit code: 0

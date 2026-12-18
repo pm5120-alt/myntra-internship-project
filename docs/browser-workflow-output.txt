@@ -1,0 +1,17 @@
+PASS browser workflow: anonymous view → signup → variant → save/restore → checkout → order snapshot/invoice → reorder/cancel → dark theme restart → inbox. No page errors.
+Final URL: http://127.0.0.1:8080/notifications
+Notifications
+In-app inbox. Native push is optional and requires a physical device and your own Expo project configuration.
+Enable native push on this device
+order
+payment
+shipping
+delivery
+price-drop
+back-in-stock
+promotion
+abandoned-cart
+order · pending · Update
+View update
+
+Exit code: 0

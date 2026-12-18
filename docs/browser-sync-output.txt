@@ -1,0 +1,4 @@
+PASS two isolated browser contexts: live theme synchronization in 93 ms
+PASS live cart synchronization across isolated browser contexts
+
+Exit code: 0

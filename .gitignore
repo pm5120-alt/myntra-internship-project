@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+myntra/node_modules/
+backend/node_modules/
+
+# Build and generated outputs
+myntra/build/
+myntra/dist/
+myntra/dist-native/
+myntra/web-build/
+myntra/.expo/
+backend/build/
+*.tsbuildinfo
+.vercel/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+myntra/.env
+myntra/.env.*
+!myntra/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+*service-account*.json
+
+# Logs and OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+coverage/
