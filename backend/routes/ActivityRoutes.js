@@ -14,6 +14,7 @@ r.post('/views', async (q, s) => { if (!Array.isArray(q.body.views) || q.body.vi
         return s.json({ views, recent: views.slice(0, 20) });
     }
 } s.status(409).json({ message: 'Retry history merge' }); });
+r.delete('/views', async (q, s) => { await A.updateOne({userId:q.userId},{$set:{views:[]},$inc:{version:1}},{upsert:true}); s.json({ok:true,views:[]}); });
 r.patch('/', async (q, s) => { const update = {}; if (['system', 'light', 'dark'].includes(q.body.theme))
     update.theme = q.body.theme; for (const key of ['favorites', 'disabled'])
     if (Array.isArray(q.body[key]) && q.body[key].length <= 50 && q.body[key].every(x => typeof x === 'string' && x.length < 100))

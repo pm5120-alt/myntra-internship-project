@@ -1,0 +1,77 @@
+{
+  "base": "https://myntra-internship-backend.onrender.com",
+  "results": [
+    {
+      "name": "Authentication: isolated account registration and login",
+      "status": "PASS"
+    },
+    {
+      "name": "Catalog is persistent and available",
+      "status": "PASS"
+    },
+    {
+      "name": "Auth required for private endpoints and forged token",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 empty and user-isolated history",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 record history, deduplicate latest and persist",
+      "status": "PASS"
+    },
+    {
+      "name": "Task1 rejects >50 entries",
+      "status": "PASS"
+    },
+    {
+      "name": "Task3 cold start vs personalized and ranking inputs",
+      "status": "PASS"
+    },
+    {
+      "name": "Task5 preferences persist, isolate and reload",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 add, validate stock, isolate, invalid quantity",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 save restore and stale optimistic concurrency",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 concurrent adds maintain quantity and unique row",
+      "status": "PASS"
+    },
+    {
+      "name": "Task2 failed stock validation and rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "Task6 transaction checkout and idempotency",
+      "status": "PASS"
+    },
+    {
+      "name": "Task6 filters and invoice ownership",
+      "status": "PASS"
+    },
+    {
+      "name": "Task4 order event durable, category and preference isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "Task6 cancel restores stock, duplicate cancel rejected, reorder",
+      "status": "PASS"
+    },
+    {
+      "name": "Task6 reject unsigned payment webhook",
+      "status": "PASS"
+    },
+    {
+      "name": "Task4 queue worker processes order event",
+      "status": "PASS"
+    }
+  ]
+}

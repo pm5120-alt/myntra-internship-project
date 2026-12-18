@@ -12,13 +12,21 @@ dotenv.config();
 if (!process.env.JWT_SECRET || process.env.JWT_SECRET.length < 32)
     throw Error('JWT_SECRET must contain at least 32 characters');
 const app = express();
-app.set('trust proxy', 1);
+app.set("trust proxy", process.env.TRUST_PROXY === "1" ? 1 : false);
 app.use('/payment/webhook', express.raw({ type: 'application/json', limit: '16kb' }), require('./routes/PaymentRoutes'));
 app.use(express.json({ limit: "64kb" }));
 app.use(cors({
-    origin: '*',
-    credentials: true,
+    origin(origin, callback) {
+        const origins = (process.env.CORS_ORIGINS || 'https://myntra-internship-project.vercel.app,http://localhost:8080,http://127.0.0.1:8080').split(',').map(s => s.trim());
+        if (!origin || origins.includes(origin)) return callback(null, true);
+        return callback(null, false);
+    },
 }));
+app.get('/health', async (req, res) => {
+    try { if (mongoose.connection.readyState !== 1) return res.status(503).json({ status: 'unavailable' });
+        await mongoose.connection.db.admin().ping(); return res.json({ status: 'ok', database: 'connected' });
+    } catch { return res.status(503).json({ status: 'unavailable' }); }
+});
 app.get("/", (req, res) => {
     res.send("✅ Myntra backend in working");
 });

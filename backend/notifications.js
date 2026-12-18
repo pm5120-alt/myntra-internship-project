@@ -1,6 +1,6 @@
 const m = require('mongoose'), crypto = require('node:crypto');
 const categories = ['order', 'payment', 'shipping', 'delivery', 'price-drop', 'back-in-stock', 'promotion', 'abandoned-cart'];
-const schema = new m.Schema({ userId: { type: m.Schema.Types.ObjectId, required: true }, category: { type: String, enum: categories }, key: { type: String, unique: true }, payload: m.Schema.Types.Mixed, status: { type: String, default: 'pending' }, attempts: { type: Number, default: 0 }, due: { type: Date, default: Date.now }, lease: String, log: [String] }, { timestamps: true });
+const schema = new m.Schema({ userId: { type: m.Schema.Types.ObjectId, required: true }, category: { type: String, enum: categories }, key: { type: String, unique: true }, payload: m.Schema.Types.Mixed, readAt: {type:Date,default:null}, status: { type: String, default: 'pending' }, attempts: { type: Number, default: 0 }, due: { type: Date, default: Date.now }, lease: String, log: [String] }, { timestamps: true });
 schema.index({ status: 1, due: 1 });
 schema.index({ userId: 1, createdAt: -1 });
 const N = m.model('Notification', schema), D = m.model('Device', new m.Schema({ userId: { type: m.Schema.Types.ObjectId, index: true }, token: { type: String, unique: true } }));

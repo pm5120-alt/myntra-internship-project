@@ -16,3 +16,5 @@ export async function mergeHistory() { await pending.catch(() => { }); const vie
     await api.post('/activity/views', { views });
     await writeAnonymous([]);
 } }
+
+export async function clearAnonymousHistory() { await pending.catch(()=>{}); await writeAnonymous([]); invalidate(); }

@@ -28,3 +28,8 @@ Source, lockfiles, environment templates, deterministic synthetic seeder, automa
 
 ## Verified physical Android APK
 The supplied `myntra-native-verified.apk` was built and installed on a Moto G85 5G. Native push receipt, tap navigation and invoice save passed. See `docs/NATIVE_VERIFICATION.md`. Use `adb reverse tcp:3000 tcp:3000` after starting the backend. The APK was signed for local testing with a debug certificate. To rebuild with a different Firebase project, provide your own `google-services.json` (excluded from submission), `EXPO_PUBLIC_EAS_PROJECT_ID`, and configured Expo FCM credentials. Use JDK17, Android SDK35/NDK26.1/CMake3.22.1; prebuild Android from a short Windows project path and run `android/gradlew.bat :app:assembleRelease`. For local delivery tests set `NOTIFICATION_TRANSPORT=expo` intentionally. The config plugin permits loopback HTTP for the USB-reversed local API.
+
+## Production deployment
+- Web: https://myntra-internship-project.vercel.app/
+- API: https://myntra-internship-backend.onrender.com/health
+- Original physically verified APK: [GitHub release v1.0.0](https://github.com/pm5120-alt/myntra-internship-project/releases/tag/v1.0.0). [Download original APK](https://github.com/pm5120-alt/myntra-internship-project/releases/download/v1.0.0/myntra-native-verified.apk). This exact APK uses a loopback API and was verified with a local ADB-reversed backend. Production APK testing requires a build with the production API URL.
