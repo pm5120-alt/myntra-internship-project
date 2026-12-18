@@ -54,7 +54,7 @@ catch (e) {
 }
 finally {
     busy = false;
-} }, 5000).unref(); return app.listen(process.env.PORT || 3000); }
+} }, 5000).unref(); const server=app.listen(process.env.PORT || 3000); if(process.env.QA_HOSTED_RUN){const run=process.env.QA_HOSTED_RUN;if(!/^[a-z0-9_]{8,30}$/.test(run))throw Error("Invalid hosted QA run identifier");const child=require("node:child_process").spawn(process.execPath,["--test","tests/workflow.test.js"],{cwd:__dirname,stdio:"inherit",env:{...process.env,TEST_MONGO_URI:process.env.MONGO_URI}});child.on("exit",code=>console.log("HOSTED_QA_RESULT",run,code));} return server; }
 if (require.main === module)
     start().catch(e => { console.error(e.message); process.exitCode = 1; });
 module.exports = { app, start };
