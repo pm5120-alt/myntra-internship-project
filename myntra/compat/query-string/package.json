@@ -1,0 +1,9 @@
+{
+  "name": "@myntra/query-string-compat",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "dependencies": {
+    "query-string-modern": "npm:query-string@10.0.1"
+  }
+}

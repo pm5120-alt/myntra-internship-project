@@ -219,7 +219,7 @@ export default function ProductDetails() {
               <Text style={styles.name}>{product.name}</Text>
             </View>
             <TouchableOpacity style={styles.wishlistButton} onPress={handleAddwishlist}>
-              <Heart size={24} color={iswishlist ? "#ff3f6c" : "#ccc"} fill={iswishlist ? "#ff3f6c" : "none"}/>
+              <Heart size={24} color={iswishlist ? palette.accent : palette.muted} fill={iswishlist ? palette.accent : "none"}/>
             </TouchableOpacity>
           </View>
 
@@ -306,12 +306,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         alignItems: "flex-start",
     },
     brand: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.muted,
         marginBottom: 5,
     },
     name: {
-        fontSize: 20,
+        fontSize: tokens.typography.title,
         fontWeight: "bold",
         color: palette.text,
         marginBottom: 10,
@@ -325,17 +325,17 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 15,
     },
     price: {
-        fontSize: 20,
+        fontSize: tokens.typography.title,
         fontWeight: "bold",
         color: palette.text,
         marginRight: 10,
     },
     discount: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.accent,
     },
     description: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.muted,
         lineHeight: 24,
         marginBottom: 20,
@@ -344,7 +344,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 20,
     },
     sizeTitle: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
         marginBottom: 10,
@@ -358,7 +358,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         width: 60,
         height: 60,
         borderRadius: 30,
-        borderWidth: 1,
+        borderWidth: tokens.borders.thin,
         borderColor: palette.border,
         justifyContent: "center",
         alignItems: "center",
@@ -368,7 +368,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.surface,
     },
     sizeText: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
     },
     selectedSizeText: {
@@ -391,7 +391,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     addToBagText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
 });

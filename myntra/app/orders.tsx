@@ -213,7 +213,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderBottomColor: palette.border,
     },
     headerTitle: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -225,12 +225,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.background,
         borderRadius: 10,
         marginBottom: 15,
-        shadowColor: "#000",
+        shadowColor: palette.shadow,
         shadowOffset: {
             width: 0,
             height: 2,
         },
-        shadowOpacity: 0.1,
+        shadowOpacity: tokens.shadows.opacity,
         shadowRadius: 3.84,
         elevation: 5,
         overflow: "hidden",
@@ -244,12 +244,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderBottomColor: palette.border,
     },
     orderId: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
     },
     orderDate: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginTop: 2,
     },
@@ -262,7 +262,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderRadius: 15,
     },
     orderStatus: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.text,
         marginLeft: 5,
     },
@@ -283,22 +283,22 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginLeft: 15,
     },
     brandName: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 2,
     },
     itemName: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
         marginBottom: 2,
     },
     itemSize: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 2,
     },
     itemPrice: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -316,13 +316,13 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 10,
     },
     detailTitle: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
         marginLeft: 10,
     },
     detailText: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         lineHeight: 20,
     },
@@ -330,12 +330,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 15,
     },
     trackingNumber: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 5,
     },
     trackingCarrier: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
     },
     timeline: {
@@ -366,18 +366,18 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         flex: 1,
     },
     timelineStatus: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         fontWeight: "bold",
         color: palette.text,
         marginBottom: 2,
     },
     timelineLocation: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 2,
     },
     timelineTimestamp: {
-        fontSize: 12,
+        fontSize: tokens.typography.caption,
         color: palette.muted,
     },
     orderFooter: {
@@ -392,11 +392,11 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 10,
     },
     totalLabel: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.muted,
     },
     totalAmount: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -407,7 +407,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         paddingVertical: 10,
     },
     detailsButtonText: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.accent,
         marginRight: 5,
     },

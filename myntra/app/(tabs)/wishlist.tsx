@@ -133,7 +133,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderBottomColor: palette.border,
     },
     headerTitle: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -148,7 +148,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 20,
     },
     emptyTitle: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         color: palette.text,
         marginTop: 20,
         marginBottom: 20,
@@ -161,7 +161,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     loginButtonText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
     wishlistItem: {
@@ -169,12 +169,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.background,
         borderRadius: 10,
         marginBottom: 15,
-        shadowColor: "#000",
+        shadowColor: palette.shadow,
         shadowOffset: {
             width: 0,
             height: 2,
         },
-        shadowOpacity: 0.1,
+        shadowOpacity: tokens.shadows.opacity,
         shadowRadius: 3.84,
         elevation: 5,
         overflow: "hidden",
@@ -188,12 +188,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 15,
     },
     brandName: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 5,
     },
     itemName: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
         marginBottom: 10,
     },
@@ -202,13 +202,13 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         alignItems: "center",
     },
     price: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
         marginRight: 10,
     },
     discount: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.accent,
     },
     removeButton: {

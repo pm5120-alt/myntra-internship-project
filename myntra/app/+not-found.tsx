@@ -23,7 +23,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 20,
     },
     text: {
-        fontSize: 20,
+        fontSize: tokens.typography.title,
         fontWeight: 600,
     },
     link: {

@@ -141,7 +141,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         color: palette.text,
     },
     subtitle: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.muted,
         marginBottom: 30,
     },
@@ -152,15 +152,15 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.surface,
         padding: 15,
         borderRadius: 10,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
     inputError: {
-        borderWidth: 1,
+        borderWidth: tokens.borders.thin,
         borderColor: palette.border,
     },
     errorText: {
         color: palette.accent,
-        fontSize: 12,
+        fontSize: tokens.typography.caption,
         marginTop: 5,
         marginLeft: 5,
     },
@@ -173,7 +173,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     passwordInput: {
         flex: 1,
         padding: 15,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
     eyeIcon: {
         padding: 15,
@@ -187,7 +187,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     buttonText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
     loginLink: {
@@ -196,6 +196,6 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     loginText: {
         color: palette.accent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
 });

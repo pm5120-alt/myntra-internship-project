@@ -262,7 +262,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderBottomColor: palette.border,
     },
     headerTitle: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -284,7 +284,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     searchInput: {
         flex: 1,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
     },
     content: {
@@ -297,12 +297,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.background,
         borderRadius: 10,
         marginBottom: 15,
-        shadowColor: "#000",
+        shadowColor: palette.shadow,
         shadowOffset: {
             width: 0,
             height: 2,
         },
-        shadowOpacity: 0.1,
+        shadowOpacity: tokens.shadows.opacity,
         shadowRadius: 3.84,
         elevation: 5,
         overflow: "hidden",
@@ -315,7 +315,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 15,
     },
     categoryName: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         fontWeight: "bold",
         color: palette.text,
         marginBottom: 10,
@@ -333,7 +333,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 8,
     },
     subcategoryText: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
     },
     categoryDetail: {
@@ -348,10 +348,10 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     backButtonText: {
         color: palette.accent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
     categoryTitle: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -369,7 +369,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.accent,
     },
     subcategoryButtonText: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.text,
     },
     selectedSubcategoryText: {
@@ -385,12 +385,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.background,
         borderRadius: 10,
         marginBottom: 15,
-        shadowColor: "#000",
+        shadowColor: palette.shadow,
         shadowOffset: {
             width: 0,
             height: 2,
         },
-        shadowOpacity: 0.1,
+        shadowOpacity: tokens.shadows.opacity,
         shadowRadius: 3.84,
         elevation: 5,
         overflow: "hidden",
@@ -404,12 +404,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 10,
     },
     brandName: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 4,
     },
     productName: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
         marginBottom: 8,
     },
@@ -418,13 +418,13 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         alignItems: "center",
     },
     price: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
         marginRight: 8,
     },
     discount: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.accent,
     },
 });

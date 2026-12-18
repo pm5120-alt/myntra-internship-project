@@ -1,0 +1,123 @@
+{
+  "deployId": "dep-dcilpiuq1p3s73fnos8g",
+  "commit": "a07c4f4f3ecb582079390886491498401f9508e6",
+  "scope": "Isolated hosted Atlas database; scripted adapter for retry/invalid-token tests; native transport not retested at user request",
+  "logs": [
+    {
+      "message": "  ✔ Signup and login issue usable JWTs (5667.530064ms)",
+      "timestamp": "2026-12-18T16:18:56.209409804Z"
+    },
+    {
+      "message": "  ✔ Concurrent history merges retain distinct entries and latest timestamps (1507.799993ms)",
+      "timestamp": "2026-12-18T16:18:57.782244491Z"
+    },
+    {
+      "message": "  ✔ Wishlist deduplicates and preferences persist (477.650794ms)",
+      "timestamp": "2026-12-18T16:18:58.260333459Z"
+    },
+    {
+      "message": "  ✔ Device token ownership cannot be stolen (555.88322ms)",
+      "timestamp": "2026-12-18T16:18:58.815969816Z"
+    },
+    {
+      "message": "  ✔ Save/restore retains SKU and stale writes conflict (344.088829ms)",
+      "timestamp": "2026-12-18T16:18:59.161097361Z"
+    },
+    {
+      "message": "  ✔ Price drop event, price detection and explicit acceptance (1479.058699ms)",
+      "timestamp": "2026-12-18T16:19:00.639577718Z"
+    },
+    {
+      "message": "  ✔ Checkout snapshots accurate totals and creates confirmation (523.457664ms)",
+      "timestamp": "2026-12-18T16:19:01.164140992Z"
+    },
+    {
+      "message": "  ✔ Combined filters and pagination metadata (135.928825ms)",
+      "timestamp": "2026-12-18T16:19:01.299922541Z"
+    },
+    {
+      "message": "  ✔ Invoice contains historical snapshot and owner-only access (133.830191ms)",
+      "timestamp": "2026-12-18T16:19:01.433478436Z"
+    },
+    {
+      "message": "  ✔ Signed payment audit deduplicates and rejects changed replay (785.381441ms)",
+      "timestamp": "2026-12-18T16:19:02.2209077Z"
+    },
+    {
+      "message": "  ✔ Shipping, delivery, return and refund restore inventory once (1650.860261ms)",
+      "timestamp": "2026-12-18T16:19:03.870350873Z"
+    },
+    {
+      "message": "  ✔ Reorder checks current price and SKU (390.665261ms)",
+      "timestamp": "2026-12-18T16:19:04.261744243Z"
+    },
+    {
+      "message": "  ✔ Back-in-stock, campaigns and abandoned-cart deduplicate (10140.014034ms)",
+      "timestamp": "2026-12-18T16:19:14.401859293Z"
+    },
+    {
+      "message": "  ✔ Real database worker retries only unfinished devices and removes invalid tokens (2173.419607ms)",
+      "timestamp": "2026-12-18T16:19:16.57563625Z"
+    },
+    {
+      "message": "  ✔ Refund completion is signed and state constrained (523.108905ms)",
+      "timestamp": "2026-12-18T16:19:17.098850161Z"
+    },
+    {
+      "message": "  ✔ Cancellation restores stock exactly once (985.154865ms)",
+      "timestamp": "2026-12-18T16:19:18.08590374Z"
+    },
+    {
+      "message": "{\"measurement\":\"local-order-query\",\"executionTimeMillis\":0,\"documentsExamined\":2,\"keysExamined\":2,\"nReturned\":2}",
+      "timestamp": "2026-12-18T16:19:18.153943597Z"
+    },
+    {
+      "message": "  ✔ Indexed order query execution measured against real MongoDB (67.747282ms)",
+      "timestamp": "2026-12-18T16:19:18.153971399Z"
+    },
+    {
+      "message": "HOSTED_QA_DATABASE_REMOVED myntra_qa_worker_261218_1616",
+      "timestamp": "2026-12-18T16:19:18.831596667Z"
+    },
+    {
+      "message": "✔ Full real-database feature workflow (33419.895655ms)",
+      "timestamp": "2026-12-18T16:19:18.837771776Z"
+    },
+    {
+      "message": "ℹ tests 18",
+      "timestamp": "2026-12-18T16:19:19.007596157Z"
+    },
+    {
+      "message": "ℹ suites 0",
+      "timestamp": "2026-12-18T16:19:19.007620488Z"
+    },
+    {
+      "message": "ℹ pass 18",
+      "timestamp": "2026-12-18T16:19:19.007624299Z"
+    },
+    {
+      "message": "ℹ fail 0",
+      "timestamp": "2026-12-18T16:19:19.007633529Z"
+    },
+    {
+      "message": "ℹ cancelled 0",
+      "timestamp": "2026-12-18T16:19:19.007636859Z"
+    },
+    {
+      "message": "ℹ skipped 0",
+      "timestamp": "2026-12-18T16:19:19.007662061Z"
+    },
+    {
+      "message": "ℹ todo 0",
+      "timestamp": "2026-12-18T16:19:19.007668021Z"
+    },
+    {
+      "message": "ℹ duration_ms 34196.349906",
+      "timestamp": "2026-12-18T16:19:19.007718364Z"
+    },
+    {
+      "message": "HOSTED_QA_RESULT worker_261218_1616 0",
+      "timestamp": "2026-12-18T16:19:19.015512011Z"
+    }
+  ]
+}

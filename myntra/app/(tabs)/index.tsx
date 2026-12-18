@@ -201,11 +201,11 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     emptyText: {
         textAlign: "center",
         marginTop: 20,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.muted,
     },
     logo: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -227,7 +227,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 15,
     },
     sectionTitle: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -254,7 +254,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     categoryName: {
         textAlign: "center",
         marginTop: 8,
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.text,
     },
     dealsScroll: {
@@ -281,7 +281,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     dealTitle: {
         color: palette.onAccent,
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         fontWeight: "bold",
     },
     productsGrid: {
@@ -295,12 +295,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 15,
         backgroundColor: palette.background,
         borderRadius: 10,
-        shadowColor: "#000",
+        shadowColor: palette.shadow,
         shadowOffset: {
             width: 0,
             height: 2,
         },
-        shadowOpacity: 0.1,
+        shadowOpacity: tokens.shadows.opacity,
         shadowRadius: 3.84,
         elevation: 5,
     },
@@ -314,12 +314,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 10,
     },
     brandName: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 2,
     },
     productName: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         marginBottom: 5,
     },
     priceRow: {
@@ -327,13 +327,13 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         alignItems: "center",
     },
     productPrice: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
         marginRight: 8,
     },
     discount: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.accent,
         fontWeight: "500",
     },

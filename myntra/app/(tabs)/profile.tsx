@@ -86,7 +86,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderBottomColor: palette.border,
     },
     headerTitle: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -100,7 +100,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 20,
     },
     emptyTitle: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         color: palette.text,
         marginTop: 20,
         marginBottom: 20,
@@ -113,7 +113,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     loginButtonText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
     userInfo: {
@@ -134,13 +134,13 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginLeft: 15,
     },
     userName: {
-        fontSize: 20,
+        fontSize: tokens.typography.title,
         fontWeight: "bold",
         color: palette.text,
         marginBottom: 5,
     },
     userEmail: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
     },
     menuSection: {
@@ -160,7 +160,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         alignItems: "center",
     },
     menuItemLabel: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
         marginLeft: 15,
     },
@@ -173,12 +173,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginHorizontal: 15,
         borderRadius: 10,
         backgroundColor: palette.background,
-        borderWidth: 1,
+        borderWidth: tokens.borders.thin,
         borderColor: palette.border,
     },
     logoutText: {
         marginLeft: 10,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.accent,
         fontWeight: "bold",
     },

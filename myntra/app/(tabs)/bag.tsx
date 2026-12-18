@@ -153,7 +153,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         borderBottomColor: palette.border,
     },
     headerTitle: {
-        fontSize: 24,
+        fontSize: tokens.typography.heading,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -168,7 +168,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 20,
     },
     emptyTitle: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         color: palette.text,
         marginTop: 20,
         marginBottom: 20,
@@ -181,7 +181,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     loginButtonText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
     bagItem: {
@@ -189,12 +189,12 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         backgroundColor: palette.background,
         borderRadius: 10,
         marginBottom: 15,
-        shadowColor: "#000",
+        shadowColor: palette.shadow,
         shadowOffset: {
             width: 0,
             height: 2,
         },
-        shadowOpacity: 0.1,
+        shadowOpacity: tokens.shadows.opacity,
         shadowRadius: 3.84,
         elevation: 5,
         overflow: "hidden",
@@ -208,22 +208,22 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 15,
     },
     brandName: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 5,
     },
     itemName: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
         marginBottom: 5,
     },
     itemSize: {
-        fontSize: 14,
+        fontSize: tokens.typography.small,
         color: palette.muted,
         marginBottom: 5,
     },
     itemPrice: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
         color: palette.text,
         marginBottom: 10,
@@ -242,7 +242,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     quantity: {
         marginHorizontal: 15,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
     removeButton: {
         marginLeft: "auto",
@@ -260,11 +260,11 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         marginBottom: 15,
     },
     totalLabel: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.text,
     },
     totalAmount: {
-        fontSize: 18,
+        fontSize: tokens.typography.subtitle,
         fontWeight: "bold",
         color: palette.text,
     },
@@ -276,7 +276,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     checkoutButtonText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
 });

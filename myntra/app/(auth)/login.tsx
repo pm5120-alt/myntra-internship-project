@@ -78,7 +78,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         color: palette.text,
     },
     subtitle: {
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         color: palette.muted,
         marginBottom: 30,
     },
@@ -87,7 +87,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
         padding: 15,
         borderRadius: 10,
         marginBottom: 15,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
     passwordContainer: {
         flexDirection: "row",
@@ -99,7 +99,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     passwordInput: {
         flex: 1,
         padding: 15,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
     eyeIcon: {
         padding: 15,
@@ -113,7 +113,7 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     buttonText: {
         color: palette.onAccent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
         fontWeight: "bold",
     },
     signupLink: {
@@ -122,6 +122,6 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
     },
     signupText: {
         color: palette.accent,
-        fontSize: 16,
+        fontSize: tokens.typography.body,
     },
 });
