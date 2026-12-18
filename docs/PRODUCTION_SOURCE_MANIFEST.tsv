@@ -8,8 +8,8 @@ backend/category.json	7c3ce5e57f6198aea2252695efc0ceb8c6e6544e1b907998bf38d7032a
 backend/domain.js	be0c7cdc5509925624fc311178476a4e09437715b3cc91effb2f39b3cb22380f	Restored exact bytes (Git may normalize text line endings)
 backend/invoice.js	d194e76944b4e473eb1e3deb438fcce4ca39d14dc01bd09ada11ceccd22fb429	Restored exact bytes (Git may normalize text line endings)
 backend/notifications.js	648a9da4a2f0d405e7ff66af4ceb70141e1ae2c947077db116c57ac39a33fad1	Restored exact bytes (Git may normalize text line endings)
-backend/package-lock.json	8c64eacee0e344044fbaa3d61b5ccaf62bbac5762e093c4127ad1c6fdccf2ef5	Restored exact bytes (Git may normalize text line endings)
-backend/package.json	307ab04796bad83b5eb133e1eddf159cd53ccc5c389d5125b8a35a498c749bed	Restored exact bytes (Git may normalize text line endings)
+backend/package-lock.json	8c64eacee0e344044fbaa3d61b5ccaf62bbac5762e093c4127ad1c6fdccf2ef5	Production security adaptation; patched dependencies and Mongoose driver
+backend/package.json	307ab04796bad83b5eb133e1eddf159cd53ccc5c389d5125b8a35a498c749bed	Production security adaptation; patched dependencies and Mongoose driver
 backend/product.json	e520e5168da89063571d07442f30f9fc45ee7ca66b3de4efa5e55225a0f0a8a2	Restored exact bytes (Git may normalize text line endings)
 backend/push-transport.js	2ec6a5d39c85055800994d87e43f872089927d80ef8aa2373ff82e35b5038c38	Restored exact bytes (Git may normalize text line endings)
 backend/server.js	fba9490a5c0f61a7920ca1d734159165d0bed4e84692c34cf357bcd8263faab6	Production adaptation; see commit diff

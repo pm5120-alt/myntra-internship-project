@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Order pagination, metadata, newest and oldest sorting",
+    "status": "PASS"
+  },
+  {
+    "name": "Valid date range, combined filters and invalid dates",
+    "status": "PASS"
+  },
+  {
+    "name": "Order snapshots, variants, unique invoices, totals and timeline",
+    "status": "PASS"
+  },
+  {
+    "name": "Invalid order and invalid return state rejected",
+    "status": "PASS"
+  }
+]

@@ -9,7 +9,6 @@
   },
   {
     "name": "System mode, logout, login and persistence",
-    "status": "FAIL",
-    "error": "expect(locator).toBeVisible() failed\n\nLocator: getByText('Theme: dark', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Theme: dark', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Theme: dark', { exact: true })\n"
+    "status": "PASS"
   }
 ]
