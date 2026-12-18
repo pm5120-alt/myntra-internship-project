@@ -7,6 +7,7 @@ import React from "react";
 import axios from "@/utils/api";
 type AuthContextType = {
     isAuthenticated: boolean;
+    isLoading: boolean;
     user: {
         _id: string;
         name: string;
@@ -21,6 +22,7 @@ export const AuthProvider = ({ children }: {
     children: React.ReactNode;
 }) => {
     const [isAuthenticated, setIsAuthenticated] = useState(false);
+    const [isLoading, setIsLoading] = useState(true);
     const [user, setUser] = useState<{
         _id: string;
         name: string;
@@ -28,19 +30,25 @@ export const AuthProvider = ({ children }: {
     } | null>(null);
     useEffect(() => {
         (async () => {
-            const data = await getUserData();
             try {
-                if (await SecureStore.getItemAsync('authToken'))
+                const data = await getUserData();
+                const token = await SecureStore.getItemAsync('authToken');
+                if (!token || !data._id || !data.name || !data.email) return;
+                try {
                     await axios.get('/activity');
-            }
-            catch {
-                await SecureStore.deleteItemAsync('authToken');
-                await clearUserData();
-                return;
-            }
-            if (data._id && data.name && data.email && await SecureStore.getItemAsync('authToken')) {
+                } catch (error) {
+                    const status = (error as any).response?.status;
+                    if (status === 401 || status === 403) {
+                        await SecureStore.deleteItemAsync('authToken');
+                        await clearUserData();
+                        return;
+                    }
+                    // Keep persisted session during temporary network or server failures.
+                }
                 setUser({ _id: data._id, name: data.name, email: data.email });
                 setIsAuthenticated(true);
+            } finally {
+                setIsLoading(false);
             }
         })();
     }, []);
@@ -88,7 +96,7 @@ export const AuthProvider = ({ children }: {
         setUser(null);
         setIsAuthenticated(false);
     };
-    return (<AuthContext.Provider value={{ isAuthenticated, user, Signup, login, logout }}>
+    return (<AuthContext.Provider value={{ isAuthenticated, isLoading, user, Signup, login, logout }}>
       {children}
     </AuthContext.Provider>);
 };

@@ -1,0 +1,19 @@
+{
+  "site": "https://myntra-internship-project.vercel.app",
+  "browser": "Chrome Chromium",
+  "results": [
+    {
+      "name": "Anonymous product view, signup and history merge",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser variant selection, cart save and restore",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser checkout and actual PDF invoice download",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

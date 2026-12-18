@@ -52,7 +52,7 @@ myntra/package.json	e1b3671cb25b3d8bc7e406373acf6ce9a6b83f0755c3830305a6ff0292bb
 myntra/README.md	341601969dfbc474ff62783b50d9e9a93fe23652418da4cd0eac3444b1152611	Restored exact bytes (Git may normalize text line endings)
 myntra/tsconfig.json	c41f420f332a161be7b6bd15591d8bae4a0abc2a2752c56860251c66827f2e60	Restored exact bytes (Git may normalize text line endings)
 myntra/app/+not-found.tsx	80aa8edb17027997b4013441df9712b0848b724c93a51cd382b8227d4fd1a6f9	Restored exact bytes (Git may normalize text line endings)
-myntra/app/checkout.tsx	30d4f7db8767ffe4bdb11016c8072e7426f7eb2f1a753349d866e180081ef924	Restored exact bytes (Git may normalize text line endings)
+myntra/app/checkout.tsx	30d4f7db8767ffe4bdb11016c8072e7426f7eb2f1a753349d866e180081ef924	Production adaptation; wait for persisted authentication before checkout
 myntra/app/notifications.tsx	4c3b44e7780cc6c078f319c214a76578046977d3b2b670fc41ff400dc9b8a10a	Restored exact bytes (Git may normalize text line endings)
 myntra/app/orders.tsx	acd9c859edb7cf50c74e1cc5e8af615c3ec30a881463a167ccec30b0e2ea2104	Restored exact bytes (Git may normalize text line endings)
 myntra/app/_layout.tsx	fc0d7fc5f30c63d7aaeb5820a192d9422ae78e8b4be3355508d5dbc9798e782e	Restored exact bytes (Git may normalize text line endings)

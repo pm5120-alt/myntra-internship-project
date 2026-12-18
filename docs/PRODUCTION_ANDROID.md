@@ -8,3 +8,5 @@ Build: successful `:app:assembleRelease`, arm64-v8a, APK signature v2 verified b
 - https://github.com/pm5120-alt/myntra-internship-project/releases/download/v1.0.0/myntra-production-final.apk
 
 The production APK includes the theme logout persistence fix. It was generated against the original compatible Expo 52 dependency lock, before subsequent web dependency audit patches. Physical testing was previously completed on the supplied original APK; repeat production-device verification was waived by the user.
+
+The later web deployment adds an authentication-restoration guard before checkout and preserves the persisted session during transient API failures. The production-compatible APK precedes that web-only verification fix.

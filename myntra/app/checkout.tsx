@@ -15,10 +15,11 @@ export default function Checkout() {
     const [requestKey] = useState(() => `${Date.now()}-${Math.random().toString(36).slice(2)}`);
     const [loading, setLoading] = useState(false);
     const router = useRouter();
-    const { user } = useAuth();
+    const { user, isLoading } = useAuth();
     React.useEffect(() => { if (user)
         axios.get('/bag/' + user._id).then(r => setTotal(r.data.filter((i: any) => !i.saved).reduce((n: number, i: any) => n + i.quotedPrice * i.quantity, 0))).catch(() => setError('Unable to load your bag')); }, [user?._id]);
     const handleplaceorder = async () => {
+        if (isLoading) return;
         if (!user) {
             router.push("/login");
             return;
@@ -108,7 +109,7 @@ export default function Checkout() {
       </ScrollView>
       <View style={styles.footer}>
         {!!error && <Text accessibilityRole="alert" style={{ color: palette.text }}>{error}</Text>}
-        <TouchableOpacity style={styles.placeOrderButton} disabled={loading} onPress={handleplaceorder}>
+        <TouchableOpacity style={styles.placeOrderButton} disabled={loading || isLoading} accessibilityRole="button" accessibilityState={{disabled:loading || isLoading}} onPress={handleplaceorder}>
           <Text style={styles.placeOrderButtonText}>{loading ? "PLACING ORDER…" : "PLACE ORDER"}</Text>
         </TouchableOpacity>
       </View>
