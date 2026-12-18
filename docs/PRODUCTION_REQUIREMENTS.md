@@ -169,3 +169,9 @@ Every task requirement is retained from the authoritative traceability document.
 | 4 | 6 | 9 | 10 | 6 |
 | 5 | 8 | 14 | 0 | 3 |
 | 6 | 22 | 2 | 7 | 4 |
+
+## Final regression evidence
+
+The final public frontend authentication-restoration fix was deployed and the 24 Chromium browser groups passed, including 16 viewport/theme groups (nine routes per group). Chrome was available on this workstation; Playwright Firefox and WebKit were unavailable. The backend reran with the patched production dependencies: 18 API, five exact ranking and four order groups passed. The five additional history-limit/CORS checks and three cross-session browser checks are recorded separately. Previous failed runs are retained in `production-browser-initial-failure.json`, `production-browser-session-race.json` and `production-sync-initial-failure.json`.
+
+All 51 tagged temporary catalog fixtures were removed; the production API again returned the four original products. The requirement counts above distinguish fully asserted requirements from remaining production coverage, including native testing waived by the user and operator-authorized positive payment/return scenarios that were only exercised in the local test suite.
