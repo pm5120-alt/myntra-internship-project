@@ -47,8 +47,8 @@ myntra/.gitignore	c1a7af27b3d3b60feaa1ecbb5da1cdb72cac0798dc29e34192b131dbe79320
 myntra/app.config.js	0fe21095c68de0d8c48bd12b3a753319913aaee90a2cb5b112374272be3868fc	Restored exact bytes (Git may normalize text line endings)
 myntra/app.json	a9ad4d77f6a29c559e96cfb4bd27387f5c1671428dc76561c8da041973d06688	Production adaptation; Expo single web output for direct dynamic routes
 myntra/jest.setup.js	68abc5c9ac0ad686a6ae5fc390295a278143c0a4404483315c65c463bc1f89dd	Restored exact bytes (Git may normalize text line endings)
-myntra/package-lock.json	cbc8d75352919005aff12751b26496c8b80097dfe938aca339cebff26d9aeaae	Restored exact bytes (Git may normalize text line endings)
-myntra/package.json	e1b3671cb25b3d8bc7e406373acf6ce9a6b83f0755c3830305a6ff0292bbb6cb	Restored exact bytes (Git may normalize text line endings)
+myntra/package-lock.json	cbc8d75352919005aff12751b26496c8b80097dfe938aca339cebff26d9aeaae	Production security adaptation; compatible patches and explicit Expo Router dependency
+myntra/package.json	e1b3671cb25b3d8bc7e406373acf6ce9a6b83f0755c3830305a6ff0292bbb6cb	Production security adaptation; compatible patches and explicit Expo Router dependency
 myntra/README.md	341601969dfbc474ff62783b50d9e9a93fe23652418da4cd0eac3444b1152611	Restored exact bytes (Git may normalize text line endings)
 myntra/tsconfig.json	c41f420f332a161be7b6bd15591d8bae4a0abc2a2752c56860251c66827f2e60	Restored exact bytes (Git may normalize text line endings)
 myntra/app/+not-found.tsx	80aa8edb17027997b4013441df9712b0848b724c93a51cd382b8227d4fd1a6f9	Restored exact bytes (Git may normalize text line endings)

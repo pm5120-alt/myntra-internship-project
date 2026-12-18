@@ -1,0 +1,5 @@
+# Production dependency audit
+
+- Backend `npm audit --omit=dev` originally reported six advisories (three critical). Compatible updates and a tested Mongoose 9.13.6 upgrade reduced the production audit to zero. The real MongoDB replica-set suite reran with 53 passing tests, and the live API, ranking and order suites reran successfully after Render deployed the dependency update.
+- Frontend `npm audit --omit=dev` originally reported 73 advisories (four critical). Compatible updates and an explicit `query-string` dependency needed by Expo Router reduced this to 51 (42 moderate, eight high, one critical). The remaining critical dependency is `tar`, a dependency of the Expo tooling. Full remediation of the remaining SDK advisories requires a major Expo/React Native migration, including renewed native compatibility verification. The project retains Expo 52 to preserve the supplied verified implementation. The updated Expo web export, TypeScript check and Jest suite passed.
+- The production Android build uses the earlier verified Expo 52 lock and contains the theme persistence fix; no new physical production-device test was requested.
