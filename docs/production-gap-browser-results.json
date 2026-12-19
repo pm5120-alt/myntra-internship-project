@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Fresh first-launch system dark theme and account-specific persistence",
+    "status": "PASS"
+  },
+  {
+    "name": "Recently-viewed quick add and wishlist preserve the selected SKU",
+    "status": "PASS"
+  },
+  {
+    "name": "Theme controls have readable contrast and usable target size",
+    "status": "PASS"
+  }
+]
