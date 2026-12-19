@@ -1,0 +1,119 @@
+{
+  "site": "https://myntra-internship-project.vercel.app",
+  "browser": "firefox",
+  "results": [
+    {
+      "name": "Anonymous product view, signup and history merge",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser variant selection, cart save and restore",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser checkout and actual PDF invoice download",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser cancel, reorder and stock restoration",
+      "status": "PASS"
+    },
+    {
+      "name": "Second session login and real-time theme sync",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser notification unread, marking read and navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser recently viewed clearing",
+      "status": "PASS"
+    },
+    {
+      "name": "light responsive 320px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 375px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 390px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 430px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 768px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 1024px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 1366px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "light responsive 1920px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 320px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 375px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 390px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 430px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 768px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 1024px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 1366px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "dark responsive 1920px core screens",
+      "status": "FAIL",
+      "error": "expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 304"
+    },
+    {
+      "name": "No browser page errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

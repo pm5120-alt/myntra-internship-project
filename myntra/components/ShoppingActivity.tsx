@@ -22,8 +22,10 @@ export default function ShoppingActivity() {
 
     useEffect(() => {
         let active = true;
+        let latestRequest = 0;
         setViews([]); setSuggestions([]); setContinued([]); setExpanded(null); setSelected({});
         async function refresh() {
+            const request = ++latestRequest;
             try {
                 let recent, recommendations, continueProducts;
                 if (user) {
@@ -48,13 +50,13 @@ export default function ShoppingActivity() {
                     continueProducts = recent;
                     recommendations = [...products].filter((p: any) => p.variants?.some((v: any) => v.stock > 0)).sort((a: any, b: any) => (b.sales || 0) * 2 + (b.views || 0) - (a.sales || 0) * 2 - (a.views || 0)).slice(0, 20);
                 }
-                if (active) {
+                if (active && request === latestRequest) {
                     setViews(recent);
                     setSuggestions(recommendations);
                     setContinued(continueProducts);
                     setError('');
                 }
-            } catch { if (active) setError('Activity unavailable. Retry from this screen.'); }
+            } catch { if (active && request === latestRequest) setError('Activity unavailable. Retry from this screen.'); }
         }
         refresh();
         const off = subscribe(refresh);

@@ -19,21 +19,36 @@
     }
   },
   {
+    "name": "Concurrent add, stale edits, remove and server-owned prices",
+    "status": "PASS",
+    "detail": {
+      "serverPrice": 499,
+      "concurrentAddStatuses": [
+        200,
+        200
+      ],
+      "versionConflict": [
+        200,
+        409
+      ]
+    }
+  },
+  {
     "name": "Actual recommendation response latency and deterministic repeat",
     "status": "PASS",
     "detail": {
       "samplesMs": [
-        205,
-        207,
-        223,
-        224,
-        227,
-        230,
-        236,
-        238
+        173,
+        177,
+        184,
+        188,
+        189,
+        190,
+        193,
+        568
       ],
-      "medianMs": 224,
-      "maxMs": 238,
+      "medianMs": 188,
+      "maxMs": 568,
       "catalogSize": 4
     }
   }

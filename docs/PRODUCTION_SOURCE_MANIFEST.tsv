@@ -7,7 +7,7 @@ backend/auth.js	aa290a4336caf99458ac18906b38048b3e99f08998ff5fcb068ba8ba5b81f937
 backend/category.json	7c3ce5e57f6198aea2252695efc0ceb8c6e6544e1b907998bf38d7032a04b470	Restored exact bytes (Git may normalize text line endings)
 backend/domain.js	be0c7cdc5509925624fc311178476a4e09437715b3cc91effb2f39b3cb22380f	Restored exact bytes (Git may normalize text line endings)
 backend/invoice.js	d194e76944b4e473eb1e3deb438fcce4ca39d14dc01bd09ada11ceccd22fb429	Restored exact bytes (Git may normalize text line endings)
-backend/notifications.js	648a9da4a2f0d405e7ff66af4ceb70141e1ae2c947077db116c57ac39a33fad1	Restored exact bytes (Git may normalize text line endings)
+backend/notifications.js	648a9da4a2f0d405e7ff66af4ceb70141e1ae2c947077db116c57ac39a33fad1	Production adaptation; gap closure and verification changes in Git history
 backend/package-lock.json	8c64eacee0e344044fbaa3d61b5ccaf62bbac5762e093c4127ad1c6fdccf2ef5	Production security adaptation; patched dependencies and Mongoose driver
 backend/package.json	307ab04796bad83b5eb133e1eddf159cd53ccc5c389d5125b8a35a498c749bed	Production security adaptation; patched dependencies and Mongoose driver
 backend/product.json	e520e5168da89063571d07442f30f9fc45ee7ca66b3de4efa5e55225a0f0a8a2	Restored exact bytes (Git may normalize text line endings)
@@ -51,10 +51,10 @@ myntra/package-lock.json	cbc8d75352919005aff12751b26496c8b80097dfe938aca339cebff
 myntra/package.json	e1b3671cb25b3d8bc7e406373acf6ce9a6b83f0755c3830305a6ff0292bbb6cb	Production security adaptation; compatible patches and explicit Expo Router dependency
 myntra/README.md	341601969dfbc474ff62783b50d9e9a93fe23652418da4cd0eac3444b1152611	Restored exact bytes (Git may normalize text line endings)
 myntra/tsconfig.json	c41f420f332a161be7b6bd15591d8bae4a0abc2a2752c56860251c66827f2e60	Restored exact bytes (Git may normalize text line endings)
-myntra/app/+not-found.tsx	80aa8edb17027997b4013441df9712b0848b724c93a51cd382b8227d4fd1a6f9	Restored exact bytes (Git may normalize text line endings)
+myntra/app/+not-found.tsx	80aa8edb17027997b4013441df9712b0848b724c93a51cd382b8227d4fd1a6f9	Production adaptation; gap closure and verification changes in Git history
 myntra/app/checkout.tsx	30d4f7db8767ffe4bdb11016c8072e7426f7eb2f1a753349d866e180081ef924	Production adaptation; wait for persisted authentication before checkout
-myntra/app/notifications.tsx	4c3b44e7780cc6c078f319c214a76578046977d3b2b670fc41ff400dc9b8a10a	Restored exact bytes (Git may normalize text line endings)
-myntra/app/orders.tsx	acd9c859edb7cf50c74e1cc5e8af615c3ec30a881463a167ccec30b0e2ea2104	Restored exact bytes (Git may normalize text line endings)
+myntra/app/notifications.tsx	4c3b44e7780cc6c078f319c214a76578046977d3b2b670fc41ff400dc9b8a10a	Production adaptation; gap closure and verification changes in Git history
+myntra/app/orders.tsx	acd9c859edb7cf50c74e1cc5e8af615c3ec30a881463a167ccec30b0e2ea2104	Production adaptation; gap closure and verification changes in Git history
 myntra/app/_layout.tsx	fc0d7fc5f30c63d7aaeb5820a192d9422ae78e8b4be3355508d5dbc9798e782e	Restored exact bytes (Git may normalize text line endings)
 myntra/components/CartControls.tsx	7d418cc90d5123b7260abc4409ac5493e6737949ade03e9fcf17bb1b5c5364cc	Restored exact bytes (Git may normalize text line endings)
 myntra/components/Collapsible.tsx	8361483b9c92e768c99639f9aadbf82d7c335a62ce65f91353b0d1748f7f0952	Restored exact bytes (Git may normalize text line endings)
@@ -65,7 +65,7 @@ myntra/components/LiveSync.tsx	6a74a12cd716f5a9e40c44b005bd148b8a8c49a9e8e1fd757
 myntra/components/ParallaxScrollView.tsx	3d060fdf36a2338b2cf55e3fd20e87c5f0e982f9f9193b077fc3771084926a5d	Restored exact bytes (Git may normalize text line endings)
 myntra/components/Primitives.tsx	67c674f8d0296458b281cf54c1b723f00fd1fb6270f9550df862ae221d8fc9b0	Production adaptation; see commit diff
 myntra/components/PushRegistration.tsx	6311d589aa24729fd23a992e8fc168ebea64a98687611195fc08b07cb16b4a10	Restored exact bytes (Git may normalize text line endings)
-myntra/components/ShoppingActivity.tsx	879a4861a2923784244278b42764b16f15bbabbefcae37485f44099411ce641e	Restored exact bytes (Git may normalize text line endings)
+myntra/components/ShoppingActivity.tsx	879a4861a2923784244278b42764b16f15bbabbefcae37485f44099411ce641e	Production adaptation; gap closure and verification changes in Git history
 myntra/components/ThemedText.tsx	59864082563f6f8ae5fcf50a9fa7c4c00a0e83d2c1dbff0082e866c4d01558aa	Restored exact bytes (Git may normalize text line endings)
 myntra/components/ThemedView.tsx	479b452a9659029faab12ea4b11cc44dd99f9a81eb0e4a50076d6a25823718df	Restored exact bytes (Git may normalize text line endings)
 myntra/components/ThemeSettings.tsx	52e58f3d4c056c77bdd89eb191a50bde19deedb5b54a3f939520b63cd01ec256	Restored exact bytes (Git may normalize text line endings)
@@ -91,7 +91,7 @@ myntra/plugins/with-loopback-network.js	6bdf84f139e61d44211f76949988ce6217a993b0
 myntra/scripts/reset-project.js	aa2d9d14411cbca1b2220d0752989143152a57b7f301e462f6ddeb27ba438484	Restored exact bytes (Git may normalize text line endings)
 myntra/utils/api.ts	792c741c54ffa375f8f37d8a908fd62d6ddeee85190874625190a42159a84470	Production adaptation; see commit diff
 myntra/utils/events.ts	4034fe8444cb95162f544ab7a4d9203b9375e4eeddc2c582e778ae92e3801bf8	Restored exact bytes (Git may normalize text line endings)
-myntra/utils/history.ts	e95cb8f8e57ea1ce2ae0a7d9cbab19da15765342890e463217cf4441a0d0b8de	Restored exact bytes (Git may normalize text line endings)
+myntra/utils/history.ts	e95cb8f8e57ea1ce2ae0a7d9cbab19da15765342890e463217cf4441a0d0b8de	Production adaptation; gap closure and verification changes in Git history
 myntra/utils/persistence.ts	9c87b6e2234c86c9a05c4ed835a11de1c75efa663911abf78d173f6317f7a83a	Restored exact bytes (Git may normalize text line endings)
 myntra/utils/storage.ts	7578bf5d50080dbc058a93523253195c451c8936155fc4c6f9c2f2b32f8c46a7	Restored exact bytes (Git may normalize text line endings)
 myntra/dist/(auth)/login.html	80e99a1c3778b3e16381ed6c75b163d42749420aa83272b325249334ec5b8157	Generated by Expo web build; local precompiled localhost bundle excluded
@@ -109,7 +109,7 @@ myntra/components/ui/IconSymbol.ios.tsx	9aaf72ffa37e4c26edce6f4a3255190632f17c58
 myntra/components/ui/IconSymbol.tsx	da7638017671575aed61dbd76c5841b43852f0e802b46522d871e0fda7210113	Restored exact bytes (Git may normalize text line endings)
 myntra/components/ui/TabBarBackground.ios.tsx	cb58c34cd41f02d01ef92fdf08277a59a227bfed0a7ff211e2449df517149ea0	Restored exact bytes (Git may normalize text line endings)
 myntra/components/ui/TabBarBackground.tsx	9803615f9bbd773112c975a0eff495f443482f5658385aba539832a9e828a57d	Restored exact bytes (Git may normalize text line endings)
-myntra/components/__tests__/Personalization-test.tsx	a221db1abdf15c11da6a69f37c01937da835949a2adfcdd9eb325ba6ee0a75f9	Restored exact bytes (Git may normalize text line endings)
+myntra/components/__tests__/Personalization-test.tsx	a221db1abdf15c11da6a69f37c01937da835949a2adfcdd9eb325ba6ee0a75f9	Production adaptation; gap closure and verification changes in Git history
 myntra/components/__tests__/ThemedText-test.tsx	690d36b5086742a6ed3607bf3cbecc04ee01c079b56bd4643f4d6d432fcbab1b	Restored exact bytes (Git may normalize text line endings)
 myntra/components/__tests__/__snapshots__/ThemedText-test.tsx.snap	2c6ecb24157c1e5af38863b0c0a5012a812cbb645107ef21ad980b6144a70d6b	Restored exact bytes (Git may normalize text line endings)
 myntra/assets/fonts/SpaceMono-Regular.ttf	4c322514d265062aa3f7fbd81f5b79391ccb74268e6a20600061e0ce33234f41	Restored exact bytes (Git may normalize text line endings)
@@ -123,16 +123,16 @@ myntra/assets/images/react-logo.png	224b7636b15e672801579b5b418077cbc2ca42f01463
 myntra/assets/images/react-logo@2x.png	fa600be9ad2f869c7a8dbaffc78bb15af741123e1319c948f0be51753a153cde	Restored exact bytes (Git may normalize text line endings)
 myntra/assets/images/react-logo@3x.png	cd84e02a5d542a3e71b7fa10a685c1b9fb51db4aff92aca6c0da6461ce17be16	Restored exact bytes (Git may normalize text line endings)
 myntra/assets/images/splash-icon.png	5f4c0a732b6325bf4071d9124d2ae67e037cb24fcc9c482ef82bea742109a3b8	Restored exact bytes (Git may normalize text line endings)
-myntra/app/(auth)/login.tsx	ea7d5c321a489e4c57b701dcceeb93ec06999f56b477f8b396a4ee576b1e6a3d	Restored exact bytes (Git may normalize text line endings)
-myntra/app/(auth)/signup.tsx	8a44556363850a3787f4fdc014bd7225eceaf6fe4e9fd59bcaf65ca8e14659c3	Restored exact bytes (Git may normalize text line endings)
-myntra/app/(auth)/_layout.tsx	d63881f4c320819194f4163889f39d343f893149564ad3f2e9e7d7799c1c6fee	Restored exact bytes (Git may normalize text line endings)
-myntra/app/(tabs)/bag.tsx	8fc587969a91dc5ddf371c7bba7f07ceb1ac4e4fbbbe3c70fcade667b363730b	Restored exact bytes (Git may normalize text line endings)
-myntra/app/(tabs)/categories.tsx	a7fc0856b0b14366e89813e3bb24bb9b89674d5ae70bce95c871af85133aba56	Restored exact bytes (Git may normalize text line endings)
-myntra/app/(tabs)/index.tsx	8634e0c4dc0d7e698a6236c0a717ba905f00b63b0a21ff5cc7f773eb45f21b2c	Restored exact bytes (Git may normalize text line endings)
+myntra/app/(auth)/login.tsx	ea7d5c321a489e4c57b701dcceeb93ec06999f56b477f8b396a4ee576b1e6a3d	Production adaptation; gap closure and verification changes in Git history
+myntra/app/(auth)/signup.tsx	8a44556363850a3787f4fdc014bd7225eceaf6fe4e9fd59bcaf65ca8e14659c3	Production adaptation; gap closure and verification changes in Git history
+myntra/app/(auth)/_layout.tsx	d63881f4c320819194f4163889f39d343f893149564ad3f2e9e7d7799c1c6fee	Production adaptation; gap closure and verification changes in Git history
+myntra/app/(tabs)/bag.tsx	8fc587969a91dc5ddf371c7bba7f07ceb1ac4e4fbbbe3c70fcade667b363730b	Production adaptation; gap closure and verification changes in Git history
+myntra/app/(tabs)/categories.tsx	a7fc0856b0b14366e89813e3bb24bb9b89674d5ae70bce95c871af85133aba56	Production adaptation; gap closure and verification changes in Git history
+myntra/app/(tabs)/index.tsx	8634e0c4dc0d7e698a6236c0a717ba905f00b63b0a21ff5cc7f773eb45f21b2c	Production adaptation; gap closure and verification changes in Git history
 myntra/app/(tabs)/profile.tsx	ea9ff5c9f9766a61eff2faca4328cd60187db5f9154248630ca6161df1e8cc1b	Production adaptation; theme persistence during logout
-myntra/app/(tabs)/wishlist.tsx	79f6b2c302d852283ebcb890b1f07a570554696ebaabcd2ac2e2039e6e93eca1	Restored exact bytes (Git may normalize text line endings)
+myntra/app/(tabs)/wishlist.tsx	79f6b2c302d852283ebcb890b1f07a570554696ebaabcd2ac2e2039e6e93eca1	Production adaptation; gap closure and verification changes in Git history
 myntra/app/(tabs)/_layout.tsx	14ee7b5d44a38129d9ffc1eb24463a9763c0c11252a3549173ea47e959faf132	Restored exact bytes (Git may normalize text line endings)
-myntra/app/product/[id].tsx	d949fcd54a0260369c32cde5b43f418e3cce7f8c91ea6a2bdbda54954eb82335	Restored exact bytes (Git may normalize text line endings)
+myntra/app/product/[id].tsx	d949fcd54a0260369c32cde5b43f418e3cce7f8c91ea6a2bdbda54954eb82335	Production adaptation; gap closure and verification changes in Git history
 backend/models/Activity.js	326faab163fd690365f711ca8515d2eded97ec9518eafe4645285038701f141a	Restored exact bytes (Git may normalize text line endings)
 backend/models/Bag.js	0f45adcc5f4b02afbaba1efedf6b7ba3e2fbae001f7edc64125ac00aa8309a35	Restored exact bytes (Git may normalize text line endings)
 backend/models/Category.js	f3c141fdd3daada1c402986ca566ff47485a02add32a881f6bea737e94f6a3ad	Restored exact bytes (Git may normalize text line endings)
@@ -140,11 +140,11 @@ backend/models/Order.js	d433f56d0c3010e757e1cb82ee0c107d5f5342ccb5b2f6237c5d3120
 backend/models/Product.js	2dca37dde98b65c4a1edab71af659e1c7762ae89f8c9d19d8365ec0be0d2d0fd	Restored exact bytes (Git may normalize text line endings)
 backend/models/User.js	6d501273691c2612122cd7b43a53d6c294cbcd273dd96626e304718840b8101d	Restored exact bytes (Git may normalize text line endings)
 backend/models/Wishlist.js	d1096e796874f49b7fa39bc6a56852816b31b836ebf3bcc299e88e2bb882505a	Restored exact bytes (Git may normalize text line endings)
-backend/routes/ActivityRoutes.js	c743b5a6d0013e519eb9442f27bb704bb3d86d65c16d9add60526f1a2c17eace	Restored exact bytes (Git may normalize text line endings)
+backend/routes/ActivityRoutes.js	c743b5a6d0013e519eb9442f27bb704bb3d86d65c16d9add60526f1a2c17eace	Production adaptation; gap closure and verification changes in Git history
 backend/routes/AdminRoutes.js	0b269fbdeab025dc63529f5e2aff5fe3d8a20f066c752a090ac998716c02a943	Restored exact bytes (Git may normalize text line endings)
-backend/routes/Bagroutes.js	0bf596befa06673647f1bb4db8a9d52a76caf6e075bba72f902e629a89533393	Restored exact bytes (Git may normalize text line endings)
+backend/routes/Bagroutes.js	0bf596befa06673647f1bb4db8a9d52a76caf6e075bba72f902e629a89533393	Production adaptation; gap closure and verification changes in Git history
 backend/routes/Categoryroutes.js	cda7165435971d2784aeb5201c4453aa7f037e249098d742c15f1330813e72eb	Restored exact bytes (Git may normalize text line endings)
-backend/routes/NotificationRoutes.js	78bd318c62e30b0c089ce21c133bea68dda2111b4e500434b9d7b23779ff522f	Restored exact bytes (Git may normalize text line endings)
+backend/routes/NotificationRoutes.js	78bd318c62e30b0c089ce21c133bea68dda2111b4e500434b9d7b23779ff522f	Production adaptation; gap closure and verification changes in Git history
 backend/routes/OrderRoutes.js	90561349374556184a6ce584418bd57f5a170d3014a6308da5d04318edf11b71	Restored exact bytes (Git may normalize text line endings)
 backend/routes/PaymentRoutes.js	f456d0f8dee33a194b72978fc92c09d31c117015c19a1233405189f8ef31299a	Restored exact bytes (Git may normalize text line endings)
 backend/routes/Productroutes.js	859e5a9fa2d4ccf379b37bf2bb8642cdce395501c60cec2a87ad6ced891ac001	Restored exact bytes (Git may normalize text line endings)
@@ -164,5 +164,5 @@ backend/tests/api.test.js	471a297e5dd8a229482a36a9e75d31579b123033873e84dedb0ecd
 backend/tests/domain.test.js	a97070049c05badfa82f5830cf5e98f0c863cd471c379e78ccba9d826fed9105	Restored exact bytes (Git may normalize text line endings)
 backend/tests/integration.test.js	d2aa53c001d66173b27ca006721dcca511d99f0b77bdb7cae61f97aa49c07f2d	Restored exact bytes (Git may normalize text line endings)
 backend/tests/models.test.js	3b94857379dc0a8e36cb606f41504ee4f085bc2d87a5b1e5f065ed41e53bb9d6	Restored exact bytes (Git may normalize text line endings)
-backend/tests/notifications.test.js	eca55cd4ec9b80e38470bc795567a9e7e52234cd455da5fdce69e1b0f426ddb3	Restored exact bytes (Git may normalize text line endings)
-backend/tests/workflow.test.js	3b5bf72f543e2a270e85aa62a92f67931603d54f3b0e08f9007aa01bf246bf28	Restored exact bytes (Git may normalize text line endings)
+backend/tests/notifications.test.js	eca55cd4ec9b80e38470bc795567a9e7e52234cd455da5fdce69e1b0f426ddb3	Production adaptation; gap closure and verification changes in Git history
+backend/tests/workflow.test.js	3b5bf72f543e2a270e85aa62a92f67931603d54f3b0e08f9007aa01bf246bf28	Production adaptation; gap closure and verification changes in Git history

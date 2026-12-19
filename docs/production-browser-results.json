@@ -1,6 +1,6 @@
 {
   "site": "https://myntra-internship-project.vercel.app",
-  "browser": "Chrome Chromium",
+  "browser": "chromium",
   "results": [
     {
       "name": "Anonymous product view, signup and history merge",
