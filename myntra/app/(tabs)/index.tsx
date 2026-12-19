@@ -122,7 +122,7 @@ export default function Home() {
       <View style={styles.header}>
         <Text style={styles.logo}>MYNTRA</Text>
         <TouchableOpacity style={styles.searchButton}>
-          <Search size={24} color={palette.accent}/>
+          <Search size={tokens.icons.regular} color={palette.accent}/>
         </TouchableOpacity>
       </View>
 
@@ -136,7 +136,7 @@ export default function Home() {
           <Text style={styles.sectionTitle}>SHOP BY CATEGORY</Text>
           <TouchableOpacity style={styles.viewAll}>
             <Text style={styles.viewAllText}>View All</Text>
-            <ChevronRight size={20} color={palette.accent}/>
+            <ChevronRight size={tokens.icons.medium} color={palette.accent}/>
           </TouchableOpacity>
         </View>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.categoriesScroll}>
@@ -301,8 +301,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
     },
     productImage: {
         width: "100%",

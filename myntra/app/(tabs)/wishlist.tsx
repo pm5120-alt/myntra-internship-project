@@ -76,7 +76,7 @@ export default function Wishlist() {
           <Text style={styles.headerTitle}>Wishlist</Text>
         </View>
         <View style={styles.emptyState}>
-          <Heart size={64} color={palette.accent}/>
+          <Heart size={tokens.icons.illustration} color={palette.accent}/>
           <Text style={styles.emptyTitle}>
             Please login to view your wishlist
           </Text>
@@ -108,7 +108,7 @@ export default function Wishlist() {
               </View>
             </View>
             <TouchableOpacity style={styles.removeButton} onPress={() => handledelete(item._id)}>
-              <Trash2 size={24} color={palette.accent}/>
+              <Trash2 size={tokens.icons.regular} color={palette.accent}/>
             </TouchableOpacity>
           </View>))}
       </ScrollView>
@@ -175,8 +175,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
         overflow: "hidden",
     },
     itemImage: {

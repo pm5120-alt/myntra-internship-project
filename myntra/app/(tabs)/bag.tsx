@@ -69,7 +69,7 @@ export default function Bag() {
           <Text style={styles.headerTitle}>Shopping Bag</Text>
         </View>
         <View style={styles.emptyState}>
-          <ShoppingBag size={64} color={palette.accent}/>
+          <ShoppingBag size={tokens.icons.illustration} color={palette.accent}/>
           <Text style={styles.emptyTitle}>Please login to view your bag</Text>
           <TouchableOpacity style={styles.loginButton} onPress={() => router.push("/login")}>
             <Text style={styles.loginButtonText}>LOGIN</Text>
@@ -109,14 +109,14 @@ export default function Bag() {
               <CartControls item={item} refresh={fetchproduct}/>
               <View style={styles.quantityContainer}>
                 <TouchableOpacity style={styles.quantityButton}>
-                  <Minus size={20} color={palette.accent}/>
+                  <Minus size={tokens.icons.medium} color={palette.accent}/>
                 </TouchableOpacity>
                 <Text style={styles.quantity}>{item.quantity}</Text>
                 <TouchableOpacity style={styles.quantityButton}>
-                  <Plus size={20} color={palette.accent}/>
+                  <Plus size={tokens.icons.medium} color={palette.accent}/>
                 </TouchableOpacity>
                 <TouchableOpacity style={styles.removeButton} onPress={() => handledelete(item._id)}>
-                  <Trash2 size={20} color={palette.accent}/>
+                  <Trash2 size={tokens.icons.medium} color={palette.accent}/>
                 </TouchableOpacity>
               </View>
             </View>
@@ -195,8 +195,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
         overflow: "hidden",
     },
     itemImage: {

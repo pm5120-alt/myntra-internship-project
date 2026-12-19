@@ -188,10 +188,10 @@ export default function TabTwoScreen() {
 
       <View style={styles.searchContainer}>
         <View style={styles.searchInputContainer}>
-          <Search size={20} color={palette.accent} style={styles.searchIcon}/>
+          <Search size={tokens.icons.medium} color={palette.accent} style={styles.searchIcon}/>
           <TextInput style={styles.searchInput} placeholder="Search for products, brands and more" value={searchQuery} onChangeText={handleSearch}/>
           {searchQuery !== "" && (<TouchableOpacity onPress={clearSearch}>
-              <X size={20} color={palette.accent}/>
+              <X size={tokens.icons.medium} color={palette.accent}/>
             </TouchableOpacity>)}
         </View>
       </View>
@@ -303,8 +303,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
         overflow: "hidden",
     },
     categoryImage: {
@@ -391,8 +391,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
         overflow: "hidden",
     },
     productImage: {

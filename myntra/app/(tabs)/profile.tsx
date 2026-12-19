@@ -28,7 +28,7 @@ export default function Profile() {
           <Text style={styles.headerTitle}>Profile</Text>
         </View>
         <View style={styles.emptyState}>
-          <User size={64} color={palette.accent}/>
+          <User size={tokens.icons.illustration} color={palette.accent}/>
           <Text style={styles.emptyTitle}>
             Please login to view your profile
           </Text>
@@ -48,7 +48,7 @@ export default function Profile() {
     <Button title="Notifications & preferences" onPress={() => router.push("/notifications")}/>
         <View style={styles.userInfo}>
           <View style={styles.avatar}>
-            <User size={40} color={palette.accent}/>
+            <User size={tokens.icons.empty} color={palette.accent}/>
           </View>
           <View style={styles.userDetails}>
             <Text style={styles.userName}>{user.name}</Text>
@@ -59,15 +59,15 @@ export default function Profile() {
         <View style={styles.menuSection}>
           {menuItems.map((item, index) => (<TouchableOpacity key={index} style={styles.menuItem} onPress={() => router.push(item.route as any)}>
               <View style={styles.menuItemLeft}>
-                <item.icon size={24} color={palette.accent}/>
+                <item.icon size={tokens.icons.regular} color={palette.accent}/>
                 <Text style={styles.menuItemLabel}>{item.label}</Text>
               </View>
-              <ChevronRight size={24} color={palette.accent}/>
+              <ChevronRight size={tokens.icons.regular} color={palette.accent}/>
             </TouchableOpacity>))}
         </View>
 
         <TouchableOpacity style={styles.logoutButton} onPress={handleLogout}>
-          <LogOut size={24} color={palette.accent}/>
+          <LogOut size={tokens.icons.regular} color={palette.accent}/>
           <Text style={styles.logoutText}>Logout</Text>
         </TouchableOpacity>
       </ScrollView>

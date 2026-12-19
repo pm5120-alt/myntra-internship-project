@@ -97,7 +97,7 @@ export default function Signup() {
         ]}>
             <TextInput style={styles.passwordInput} placeholder="Password" value={formData.password} onChangeText={(text) => setFormData({ ...formData, password: text })} secureTextEntry={!showPassword}/>
             <TouchableOpacity style={styles.eyeIcon} onPress={() => setShowPassword(!showPassword)}>
-              {showPassword ? (<EyeOff size={20} color={palette.accent}/>) : (<Eye size={20} color={palette.accent}/>)}
+              {showPassword ? (<EyeOff size={tokens.icons.medium} color={palette.accent}/>) : (<Eye size={tokens.icons.medium} color={palette.accent}/>)}
             </TouchableOpacity>
           </View>
           {errors.password ? (<Text style={styles.errorText}>{errors.password}</Text>) : null}

@@ -219,7 +219,7 @@ export default function ProductDetails() {
               <Text style={styles.name}>{product.name}</Text>
             </View>
             <TouchableOpacity style={styles.wishlistButton} onPress={handleAddwishlist}>
-              <Heart size={24} color={iswishlist ? palette.accent : palette.muted} fill={iswishlist ? palette.accent : "none"}/>
+              <Heart size={tokens.icons.regular} color={iswishlist ? palette.accent : palette.muted} fill={iswishlist ? palette.accent : "none"}/>
             </TouchableOpacity>
           </View>
 
@@ -252,7 +252,7 @@ export default function ProductDetails() {
       <View style={styles.footer}>
         <TouchableOpacity style={styles.addToBagButton} onPress={handleAddToBag} disabled={loading}>
           {loading ? (<ActivityIndicator size="small" color={palette.accent}/>) : (<>
-              <ShoppingBag size={20} color={palette.accent}/>
+              <ShoppingBag size={tokens.icons.medium} color={palette.accent}/>
               <Text style={styles.addToBagText}>ADD TO BAG</Text>
             </>)}
         </TouchableOpacity>

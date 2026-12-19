@@ -56,7 +56,7 @@ export default function Checkout() {
       <ScrollView style={styles.content}>
         <View style={styles.section}>
           <View style={styles.sectionHeader}>
-            <MapPin size={24} color={palette.accent}/>
+            <MapPin size={tokens.icons.regular} color={palette.accent}/>
             <Text style={styles.sectionTitle}>Shipping Address</Text>
           </View>
           <View style={styles.form}>
@@ -76,7 +76,7 @@ export default function Checkout() {
         {/* Payment Section */}
         <View style={styles.section}>
           <View style={styles.sectionHeader}>
-            <CreditCard size={24} color={palette.accent}/>
+            <CreditCard size={tokens.icons.regular} color={palette.accent}/>
             <Text style={styles.sectionTitle}>Payment Method</Text>
           </View>
           <Text style={styles.summaryLabel}>Cash on delivery. No real payment is collected in this offline submission.</Text>
@@ -84,7 +84,7 @@ export default function Checkout() {
         {/* Order Summary */}
         <View style={styles.section}>
           <View style={styles.sectionHeader}>
-            <Truck size={24} color={palette.accent}/>
+            <Truck size={tokens.icons.regular} color={palette.accent}/>
             <Text style={styles.sectionTitle}>Order Summary</Text>
           </View>
           <View style={styles.summary}>
@@ -147,8 +147,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
     },
     sectionHeader: {
         flexDirection: "row",

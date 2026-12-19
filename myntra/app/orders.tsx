@@ -107,7 +107,7 @@ export default function Orders() {
                 <Text style={styles.orderDate}>{order.date}</Text>
               </View>
               <View style={styles.statusContainer}>
-                <Package size={16} color={palette.accent}/>
+                <Package size={tokens.icons.small} color={palette.accent}/>
                 <Text style={styles.orderStatus}>{order.status}</Text>
               </View>
             </TouchableOpacity>
@@ -126,7 +126,7 @@ export default function Orders() {
             {expandedOrder === order._id && (<View style={styles.orderDetails}>
                 <View style={styles.detailSection}>
                   <View style={styles.detailHeader}>
-                    <MapPin size={20} color={palette.accent}/>
+                    <MapPin size={tokens.icons.medium} color={palette.accent}/>
                     <Text style={styles.detailTitle}>Shipping Address</Text>
                   </View>
                   <Text style={styles.detailText}>{order.shippingAddress}</Text>
@@ -134,7 +134,7 @@ export default function Orders() {
 
                 <View style={styles.detailSection}>
                   <View style={styles.detailHeader}>
-                    <CreditCard size={20} color={palette.accent}/>
+                    <CreditCard size={tokens.icons.medium} color={palette.accent}/>
                     <Text style={styles.detailTitle}>Payment Method</Text>
                   </View>
                   <Text style={styles.detailText}>{order.paymentMethod}</Text>
@@ -142,7 +142,7 @@ export default function Orders() {
 
                 <View style={styles.detailSection}>
                   <View style={styles.detailHeader}>
-                    <Truck size={20} color={palette.accent}/>
+                    <Truck size={tokens.icons.medium} color={palette.accent}/>
                     <Text style={styles.detailTitle}>Tracking Information</Text>
                   </View>
                   <View style={styles.trackingInfo}>
@@ -187,7 +187,7 @@ export default function Orders() {
                 <Text style={styles.detailsButtonText}>
                   {expandedOrder === order._id ? "Hide Details" : "View Details"}
                 </Text>
-                <ChevronRight size={20} color={palette.accent}/>
+                <ChevronRight size={tokens.icons.medium} color={palette.accent}/>
               </TouchableOpacity>
             </View>
           </View>))}
@@ -231,8 +231,8 @@ const makeStyles = (palette: typeof tokens.light) => StyleSheet.create({
             height: 2,
         },
         shadowOpacity: tokens.shadows.opacity,
-        shadowRadius: 3.84,
-        elevation: 5,
+        shadowRadius: tokens.shadows.radius,
+        elevation: tokens.shadows.elevation,
         overflow: "hidden",
     },
     orderHeader: {

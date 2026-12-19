@@ -38,7 +38,7 @@ export default function Login() {
         <View style={styles.passwordContainer}>
           <TextInput style={styles.passwordInput} placeholder="Password" value={password} onChangeText={setPassword} secureTextEntry={!showPassword}/>
           <TouchableOpacity style={styles.eyeIcon} onPress={() => setShowPassword(!showPassword)}>
-            {showPassword ? (<EyeOff size={20} color={palette.accent}/>) : (<Eye size={20} color={palette.accent}/>)}
+            {showPassword ? (<EyeOff size={tokens.icons.medium} color={palette.accent}/>) : (<Eye size={tokens.icons.medium} color={palette.accent}/>)}
           </TouchableOpacity>
         </View>
         <TouchableOpacity style={styles.button} onPress={handleLogin} disabled={isloading}>

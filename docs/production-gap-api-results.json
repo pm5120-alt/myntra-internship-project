@@ -12,8 +12,8 @@
     "status": "PASS",
     "detail": {
       "concurrentStatuses": [
-        409,
-        200
+        200,
+        409
       ],
       "twoOwnedTokens": true
     }
@@ -23,17 +23,17 @@
     "status": "PASS",
     "detail": {
       "samplesMs": [
-        213,
-        214,
-        215,
-        217,
-        218,
-        218,
-        219,
-        225
+        205,
+        207,
+        223,
+        224,
+        227,
+        230,
+        236,
+        238
       ],
-      "medianMs": 217,
-      "maxMs": 225,
+      "medianMs": 224,
+      "maxMs": 238,
       "catalogSize": 4
     }
   }

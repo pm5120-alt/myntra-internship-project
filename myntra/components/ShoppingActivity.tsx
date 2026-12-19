@@ -25,19 +25,33 @@ export default function ShoppingActivity() {
         setViews([]); setSuggestions([]); setContinued([]); setExpanded(null); setSelected({});
         async function refresh() {
             try {
-                const [productsResponse, a, r] = await Promise.all([
-                    api.get('/product'),
-                    user ? api.get('/activity').then(res => res.data) : readAnonymous().then(views => ({ views })),
-                    user ? api.get('/activity/recommendations').then(res => res.data) : Promise.resolve(null),
-                ]);
-                const products = productsResponse.data;
-                const recommendations = r?.recommendations || [...products].filter((p: any) => p.variants?.some((v: any) => v.stock > 0)).sort((a: any, b: any) => (b.sales || 0) * 2 + (b.views || 0) - (a.sales || 0) * 2 - (a.views || 0)).slice(0, 20);
-                const byId = new Map(products.map((p: any) => [p._id, p]));
-                const resolve = (items: any[]) => items.map(v => byId.get(v.productId)).filter(Boolean);
+                let recent, recommendations, continueProducts;
+                if (user) {
+                    const response = (await api.get('/activity/recommendations')).data;
+                    recommendations = response.recommendations;
+                    if (Array.isArray(response.recentProducts) && Array.isArray(response.continueProducts)) {
+                        recent = response.recentProducts;
+                        continueProducts = response.continueProducts;
+                    } else {
+                        // A client can briefly reach the previous API during a rolling deployment.
+                        const [catalog, activity] = await Promise.all([api.get('/product'), api.get('/activity')]);
+                        const byId = new Map(catalog.data.map((p: any) => [p._id, p]));
+                        const resolve = (items: any[]) => items.map(v => byId.get(v.productId)).filter(Boolean);
+                        recent = resolve(activity.data.views.slice(0, 20));
+                        continueProducts = resolve(response.continueShopping);
+                    }
+                } else {
+                    const [productsResponse, history] = await Promise.all([api.get('/product'), readAnonymous()]);
+                    const products = productsResponse.data;
+                    const byId = new Map(products.map((p: any) => [p._id, p]));
+                    recent = history.slice(0, 20).map(v => byId.get(v.productId)).filter(Boolean);
+                    continueProducts = recent;
+                    recommendations = [...products].filter((p: any) => p.variants?.some((v: any) => v.stock > 0)).sort((a: any, b: any) => (b.sales || 0) * 2 + (b.views || 0) - (a.sales || 0) * 2 - (a.views || 0)).slice(0, 20);
+                }
                 if (active) {
-                    setViews(resolve(a.views.slice(0, 20)));
+                    setViews(recent);
                     setSuggestions(recommendations);
-                    setContinued(resolve(r?.continueShopping || a.views));
+                    setContinued(continueProducts);
                     setError('');
                 }
             } catch { if (active) setError('Activity unavailable. Retry from this screen.'); }
