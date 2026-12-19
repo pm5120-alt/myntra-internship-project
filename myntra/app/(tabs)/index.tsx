@@ -141,7 +141,7 @@ export default function Home() {
         </View>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.categoriesScroll}>
           {isLoading ? (<ActivityIndicator size="large" color={palette.accent} style={styles.loader}/>) : !categories || categories.length === 0 ? (<Text style={styles.emptyText}>No categories available</Text>) : (categories.map((category: any) => (<TouchableOpacity key={category._id} style={styles.categoryCard}>
-                <Image source={{ uri: category.image }} style={styles.categoryImage}/>
+                <Image source={{ uri: category.image }} accessibilityLabel={category.name + " fashion"} style={styles.categoryImage}/>
                 <Text style={styles.categoryName}>{category.name}</Text>
               </TouchableOpacity>)))}
         </ScrollView>

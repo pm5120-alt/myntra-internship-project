@@ -1,0 +1,25 @@
+// Catalog images are bundled to keep the supplied catalog independent of remote image availability.
+import {ImageSourcePropType} from "react-native";
+export const catalogImages: Record<string, ImageSourcePropType> = {
+    "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop": require("../assets/catalog/e2f9e5171c22.jpg"),
+    "https://images.unsplash.com/photo-1618244972963-dbad0c4abf18?w=500&auto=format&fit=crop": require("../assets/catalog/351e2f64b07d.jpg"),
+    "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=500&auto=format&fit=crop": require("../assets/catalog/8ef4a96e0d92.jpg"),
+    "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop": require("../assets/catalog/7b34d921a581.jpg"),
+    "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&auto=format&fit=crop": require("../assets/catalog/f44ac09e921c.jpg"),
+    "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=500&auto=format&fit=crop": require("../assets/catalog/c3714c7fb23d.jpg"),
+    "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500&auto=format&fit=crop": require("../assets/catalog/0ff31bb040df.jpg"),
+    "https://images.unsplash.com/photo-1523205771623-e0faa4d2813d?w=500&auto=format&fit=crop": require("../assets/catalog/34525f164908.jpg"),
+    "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&auto=format&fit=crop": require("../assets/catalog/d4fceaf710fd.jpg"),
+    "https://images.unsplash.com/photo-1601933973783-43cf8a7d4c5f?w=500&auto=format&fit=crop": require("../assets/catalog/368f4b0f29a9.jpg"),
+    "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500&auto=format&fit=crop": require("../assets/catalog/5e7475691ccd.jpg"),
+    "https://images.unsplash.com/photo-1623609163859-ca93c959b98a?w=500&auto=format&fit=crop": require("../assets/catalog/f67b9219524e.jpg"),
+    "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500&auto=format&fit=crop": require("../assets/catalog/8a668d1bfc17.jpg"),
+    "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop": require("../assets/catalog/8511a575caf8.jpg"),
+    "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=500&auto=format&fit=crop": require("../assets/catalog/6caefecf6b88.jpg"),
+    "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&auto=format&fit=crop": require("../assets/catalog/c960870d1c66.jpg"),
+    "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&auto=format&fit=crop": require("../assets/catalog/b40c57c574ec.jpg"),
+    "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&auto=format&fit=crop": require("../assets/catalog/6366f3b5f058.jpg"),
+    "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&auto=format&fit=crop": require("../assets/catalog/83ded6427c33.jpg"),
+    "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop": require("../assets/catalog/cbaa481b2e7c.jpg"),
+    "https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2": require("../assets/catalog/c3e3f36b1894.jpg"),
+};
